@@ -1,0 +1,39 @@
+# Model weights, checkpoints and caches (download or regenerate them)
+pretrained_models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.dat
+*.bz2
+
+# Never commit face images or the dataset
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.xlsx
+input_photos/
+full_pipeline/
+defense_samples/
+
+# Archives, caches, editor files
+*.zip
+*.rar
+*.tar
+*.gz
+*.7z
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

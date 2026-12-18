@@ -1,0 +1,70 @@
+{
+  "time": "Sun Nov 15 22:58:38 2026",
+  "final_variant": "v4 anatomy + mask",
+  "strength": 1.0,
+  "summary": [
+    {
+      "variant": "real after (decoded)",
+      "change_inside": 18.4887,
+      "change_outside": 26.0563,
+      "percent_change_inside": 9.8784,
+      "region_percent_of_image": 11.7664,
+      "moved_toward_real_after_inside": 18.4887,
+      "identity_cosine_to_recon": 0.7383
+    },
+    {
+      "variant": "Stage 2",
+      "change_inside": 6.4557,
+      "change_outside": 5.6289,
+      "percent_change_inside": 13.1347,
+      "region_percent_of_image": 11.7664,
+      "moved_toward_real_after_inside": 0.5934,
+      "identity_cosine_to_recon": 0.9681
+    },
+    {
+      "variant": "Stage 2 + mask",
+      "change_inside": 5.7393,
+      "change_outside": 0.0833,
+      "percent_change_inside": 89.0521,
+      "region_percent_of_image": 11.7664,
+      "moved_toward_real_after_inside": 0.6649,
+      "identity_cosine_to_recon": 0.9811
+    },
+    {
+      "variant": "v4 selected layers",
+      "change_inside": 1.7514,
+      "change_outside": 1.1115,
+      "percent_change_inside": 15.561,
+      "region_percent_of_image": 11.7664,
+      "moved_toward_real_after_inside": 0.1355,
+      "identity_cosine_to_recon": 0.9948
+    },
+    {
+      "variant": "v4 selected + mask",
+      "change_inside": 1.6267,
+      "change_outside": 0.0123,
+      "percent_change_inside": 93.9377,
+      "region_percent_of_image": 11.7664,
+      "moved_toward_real_after_inside": 0.1356,
+      "identity_cosine_to_recon": 0.9968
+    },
+    {
+      "variant": "v4 anatomy layers",
+      "change_inside": 2.8107,
+      "change_outside": 1.6842,
+      "percent_change_inside": 15.6127,
+      "region_percent_of_image": 11.7664,
+      "moved_toward_real_after_inside": 0.2215,
+      "identity_cosine_to_recon": 0.9908
+    },
+    {
+      "variant": "v4 anatomy + mask",
+      "change_inside": 2.576,
+      "change_outside": 0.0209,
+      "percent_change_inside": 93.14,
+      "region_percent_of_image": 11.7664,
+      "moved_toward_real_after_inside": 0.2258,
+      "identity_cosine_to_recon": 0.9941
+    }
+  ]
+}

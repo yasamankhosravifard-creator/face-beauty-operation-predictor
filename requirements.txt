@@ -1,0 +1,13 @@
+torch==2.6.*
+torchvision
+numpy
+pandas
+openpyxl
+scikit-learn==1.4.*
+scipy
+pillow
+matplotlib
+tqdm
+dlib
+opencv-python
+ninja

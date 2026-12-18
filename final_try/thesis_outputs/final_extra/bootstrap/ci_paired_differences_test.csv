@@ -1,0 +1,5 @@
+split,faces,difference,metric,estimate,ci_low,ci_high,interval_includes_zero
+test,326,Stage 2 + mask minus v4 anatomy + mask,toward real after,0.4391493016905351,0.21247719349196764,0.6656018748713023,False
+test,326,Stage 2 + mask minus v4 anatomy + mask,identity,-0.013012898845906617,-0.014947009744819708,-0.011279871844989436,False
+test,326,Stage 2 + mask minus Stage 2,toward real after,0.07155980595296096,0.030809544161050702,0.11388520590933839,False
+test,326,v4 anatomy + mask minus v4 anatomy layers,toward real after,0.004316428013465878,-0.007834501830472431,0.016853844313710897,True

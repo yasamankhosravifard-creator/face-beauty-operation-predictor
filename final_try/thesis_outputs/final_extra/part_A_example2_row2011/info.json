@@ -1,0 +1,62 @@
+{
+  "row": 2011,
+  "file": "2012b.jpg",
+  "why_chosen": "fully correct, main operation face slimming",
+  "true_operations": [
+    "face slimming"
+  ],
+  "predicted_operations": [
+    "face slimming"
+  ],
+  "probabilities": {
+    "rejuvenation": 0.0586,
+    "forehead botox": 0.2541,
+    "smile line botox": 0.0387,
+    "jaw reshaping": 0.2463,
+    "cheek filler": 0.0491,
+    "blepharoplasty": 0.0864,
+    "rhinoplasty": 0.0137,
+    "face lift": 0.0911,
+    "chin filler": 0.1385,
+    "face slimming": 0.9663,
+    "lip filler": 0.0248,
+    "under eye filler": 0.1254
+  },
+  "thresholds": {
+    "rejuvenation": 0.35,
+    "forehead botox": 0.45,
+    "smile line botox": 0.6,
+    "jaw reshaping": 0.4,
+    "cheek filler": 0.3,
+    "blepharoplasty": 0.4,
+    "rhinoplasty": 0.5,
+    "face lift": 0.35,
+    "chin filler": 0.45,
+    "face slimming": 0.4,
+    "lip filler": 0.45,
+    "under eye filler": 0.4
+  },
+  "metrics": {
+    "(a) Stage 2 + mask, predicted labels": {
+      "identity_cosine_to_recon": 0.9978,
+      "change_inside": 5.0235,
+      "change_outside": 0.0725,
+      "percent_change_inside": 93.7075,
+      "toward_real_after_inside_true_region": -2.4942
+    },
+    "(b) v4 anatomy + mask, predicted labels": {
+      "identity_cosine_to_recon": 0.9961,
+      "change_inside": 5.5347,
+      "change_outside": 0.0658,
+      "percent_change_inside": 94.755,
+      "toward_real_after_inside_true_region": -2.549
+    },
+    "(d) Stage 2 + mask, true labels": {
+      "identity_cosine_to_recon": 0.9978,
+      "change_inside": 5.0235,
+      "change_outside": 0.0725,
+      "percent_change_inside": 93.7075,
+      "toward_real_after_inside_true_region": -2.4942
+    }
+  }
+}

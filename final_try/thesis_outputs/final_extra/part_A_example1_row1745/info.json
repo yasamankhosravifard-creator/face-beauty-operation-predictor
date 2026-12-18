@@ -1,0 +1,62 @@
+{
+  "row": 1745,
+  "file": "1746b.jpg",
+  "why_chosen": "fully correct, main operation rhinoplasty",
+  "true_operations": [
+    "rhinoplasty"
+  ],
+  "predicted_operations": [
+    "rhinoplasty"
+  ],
+  "probabilities": {
+    "rejuvenation": 0.1432,
+    "forehead botox": 0.0782,
+    "smile line botox": 0.2642,
+    "jaw reshaping": 0.081,
+    "cheek filler": 0.0664,
+    "blepharoplasty": 0.042,
+    "rhinoplasty": 0.9886,
+    "face lift": 0.0895,
+    "chin filler": 0.0614,
+    "face slimming": 0.0195,
+    "lip filler": 0.043,
+    "under eye filler": 0.1213
+  },
+  "thresholds": {
+    "rejuvenation": 0.35,
+    "forehead botox": 0.45,
+    "smile line botox": 0.6,
+    "jaw reshaping": 0.4,
+    "cheek filler": 0.3,
+    "blepharoplasty": 0.4,
+    "rhinoplasty": 0.5,
+    "face lift": 0.35,
+    "chin filler": 0.45,
+    "face slimming": 0.4,
+    "lip filler": 0.45,
+    "under eye filler": 0.4
+  },
+  "metrics": {
+    "(a) Stage 2 + mask, predicted labels": {
+      "identity_cosine_to_recon": 0.9905,
+      "change_inside": 3.6753,
+      "change_outside": 0.0117,
+      "percent_change_inside": 91.1425,
+      "toward_real_after_inside_true_region": 0.961
+    },
+    "(b) v4 anatomy + mask, predicted labels": {
+      "identity_cosine_to_recon": 0.989,
+      "change_inside": 2.5303,
+      "change_outside": 0.0042,
+      "percent_change_inside": 95.2243,
+      "toward_real_after_inside_true_region": -0.4542
+    },
+    "(d) Stage 2 + mask, true labels": {
+      "identity_cosine_to_recon": 0.9905,
+      "change_inside": 3.6753,
+      "change_outside": 0.0117,
+      "percent_change_inside": 91.1425,
+      "toward_real_after_inside_true_region": 0.961
+    }
+  }
+}

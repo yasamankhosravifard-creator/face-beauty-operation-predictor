@@ -1,0 +1,1537 @@
+dataset_row,operation,measure,variant,change,real_after_change
+5,forehead botox,brow height,v4 selected layers,-0.0042329929800296595,-0.06413204399843708
+5,forehead botox,brow height,v4 anatomy layers,-0.010960812459511526,-0.06413204399843708
+5,forehead botox,brow height,Stage 2,-0.012033816939489794,-0.06413204399843708
+5,forehead botox,brow height,v4 selected + mask,0.0,-0.06413204399843708
+5,forehead botox,brow height,v4 anatomy + mask,-0.014387546046999933,-0.06413204399843708
+5,forehead botox,brow height,Stage 2 + mask,-0.006355752848403395,-0.06413204399843708
+8,forehead botox,brow height,v4 selected layers,-0.007885034184967887,-0.06737214622524287
+8,forehead botox,brow height,v4 anatomy layers,-0.012944726471352475,-0.06737214622524287
+8,forehead botox,brow height,Stage 2,-0.015381295929671968,-0.06737214622524287
+8,forehead botox,brow height,v4 selected + mask,-0.004075436367394825,-0.06737214622524287
+8,forehead botox,brow height,v4 anatomy + mask,-0.013484378288250498,-0.06737214622524287
+8,forehead botox,brow height,Stage 2 + mask,-0.021963865958647633,-0.06737214622524287
+36,lip filler,lip height,v4 selected layers,0.012372084049609933,0.0336235673991267
+36,lip filler,lip height,v4 anatomy layers,0.011914883925737335,0.0336235673991267
+36,lip filler,lip height,Stage 2,0.011903918403013969,0.0336235673991267
+36,lip filler,lip height,v4 selected + mask,0.010083572568534649,0.0336235673991267
+36,lip filler,lip height,v4 anatomy + mask,0.011914883925737335,0.0336235673991267
+36,lip filler,lip height,Stage 2 + mask,0.03572440773526114,0.0336235673991267
+39,lip filler,lip height,v4 selected layers,0.011475517372339566,0.05131875035784392
+39,lip filler,lip height,v4 anatomy layers,0.02295300258062119,0.05131875035784392
+39,lip filler,lip height,Stage 2,0.03412979984461395,0.05131875035784392
+39,lip filler,lip height,v4 selected + mask,0.011475517372339566,0.05131875035784392
+39,lip filler,lip height,v4 anatomy + mask,0.011475517372339566,0.05131875035784392
+39,lip filler,lip height,Stage 2 + mask,0.02295300258062119,0.05131875035784392
+48,rhinoplasty,nose width,v4 selected layers,5.7201356684966065e-05,7.627586172148648e-05
+48,rhinoplasty,nose width,v4 anatomy layers,-0.003243438132149834,7.627586172148648e-05
+48,rhinoplasty,nose width,Stage 2,-0.0032618769134640235,7.627586172148648e-05
+48,rhinoplasty,nose width,v4 selected + mask,7.627586172148648e-05,7.627586172148648e-05
+48,rhinoplasty,nose width,v4 anatomy + mask,-0.0032618769134640235,7.627586172148648e-05
+48,rhinoplasty,nose width,Stage 2 + mask,0.00029472657212348263,7.627586172148648e-05
+57,blepharoplasty,eye opening,v4 selected layers,-0.0012490656416743878,-0.0012746693688453353
+57,blepharoplasty,eye opening,v4 anatomy layers,0.00567180214064604,-0.0012746693688453353
+57,blepharoplasty,eye opening,Stage 2,-0.006037880859481148,-0.0012746693688453353
+57,blepharoplasty,eye opening,v4 selected + mask,0.0025477308368760526,-0.0012746693688453353
+57,blepharoplasty,eye opening,v4 anatomy + mask,-0.0033140029027243917,-0.0012746693688453353
+57,blepharoplasty,eye opening,Stage 2 + mask,0.0,-0.0012746693688453353
+60,blepharoplasty,eye opening,v4 selected layers,0.0028409090909090884,-0.0002224330017246562
+60,blepharoplasty,eye opening,v4 anatomy layers,0.004522311183094124,-0.0002224330017246562
+60,blepharoplasty,eye opening,Stage 2,0.007530928632154446,-0.0002224330017246562
+60,blepharoplasty,eye opening,v4 selected + mask,0.005681818181818191,-0.0002224330017246562
+60,blepharoplasty,eye opening,v4 anatomy + mask,0.003042806283708746,-0.0002224330017246562
+60,blepharoplasty,eye opening,Stage 2 + mask,0.004721939868109509,-0.0002224330017246562
+61,forehead botox,brow height,v4 selected layers,0.005427531966157972,0.028752303177048855
+61,forehead botox,brow height,v4 anatomy layers,-0.005592665728194307,0.028752303177048855
+61,forehead botox,brow height,Stage 2,2.531179989559429e-05,0.028752303177048855
+61,forehead botox,brow height,v4 selected + mask,-0.00020037413648571478,0.028752303177048855
+61,forehead botox,brow height,v4 anatomy + mask,-0.005617622936141542,0.028752303177048855
+61,forehead botox,brow height,Stage 2 + mask,0.005617622936141542,0.028752303177048855
+72,rhinoplasty,nose width,v4 selected layers,0.0,0.007490636704119813
+72,rhinoplasty,nose width,v4 anatomy layers,-0.0036204744069912587,0.007490636704119813
+72,rhinoplasty,nose width,Stage 2,0.0,0.007490636704119813
+72,rhinoplasty,nose width,v4 selected + mask,0.0,0.007490636704119813
+72,rhinoplasty,nose width,v4 anatomy + mask,0.0037027579162410285,0.007490636704119813
+72,rhinoplasty,nose width,Stage 2 + mask,0.0,0.007490636704119813
+80,jaw reshaping,lower-face width,v4 selected layers,0.011489427297894705,0.10299751883032271
+80,jaw reshaping,lower-face width,v4 anatomy layers,0.01104744278943759,0.10299751883032271
+80,jaw reshaping,lower-face width,Stage 2,0.06893789114671978,0.10299751883032271
+80,jaw reshaping,lower-face width,v4 selected + mask,0.01297992053259911,0.10299751883032271
+80,jaw reshaping,lower-face width,v4 anatomy + mask,0.01104744278943759,0.10299751883032271
+80,jaw reshaping,lower-face width,Stage 2 + mask,0.0456897689421516,0.10299751883032271
+80,rhinoplasty,nose width,v4 selected layers,-0.00019811789763007903,-0.03445991488021194
+80,rhinoplasty,nose width,v4 anatomy layers,-0.00019811789763007903,-0.03445991488021194
+80,rhinoplasty,nose width,Stage 2,-0.00019811789763007903,-0.03445991488021194
+80,rhinoplasty,nose width,v4 selected + mask,0.011487652672568405,-0.03445991488021194
+80,rhinoplasty,nose width,v4 anatomy + mask,0.0,-0.03445991488021194
+80,rhinoplasty,nose width,Stage 2 + mask,0.0,-0.03445991488021194
+89,rhinoplasty,nose width,v4 selected layers,-0.00024235888273893558,-0.0061951380352175955
+89,rhinoplasty,nose width,v4 anatomy layers,-0.00022462928532140936,-0.0061951380352175955
+89,rhinoplasty,nose width,Stage 2,-0.011460584341501212,-0.0061951380352175955
+89,rhinoplasty,nose width,v4 selected + mask,-0.011460584341501212,-0.0061951380352175955
+89,rhinoplasty,nose width,v4 anatomy + mask,-0.00022462928532140936,-0.0061951380352175955
+89,rhinoplasty,nose width,Stage 2 + mask,-0.011460584341501212,-0.0061951380352175955
+90,blepharoplasty,eye opening,v4 selected layers,0.0012502529996455125,0.005396087505803296
+90,blepharoplasty,eye opening,v4 anatomy layers,0.002765237211295471,0.005396087505803296
+90,blepharoplasty,eye opening,Stage 2,-0.0041002058815113734,0.005396087505803296
+90,blepharoplasty,eye opening,v4 selected + mask,0.004046560291966775,0.005396087505803296
+90,blepharoplasty,eye opening,v4 anatomy + mask,-0.0015587357643994382,0.005396087505803296
+90,blepharoplasty,eye opening,Stage 2 + mask,-0.001438965831082592,0.005396087505803296
+98,rhinoplasty,nose width,v4 selected layers,-0.003720306480257729,0.011649915385553544
+98,rhinoplasty,nose width,v4 anatomy layers,-0.00353638916435145,0.011649915385553544
+98,rhinoplasty,nose width,Stage 2,-0.003720306480257729,0.011649915385553544
+98,rhinoplasty,nose width,v4 selected + mask,-0.003720306480257729,0.011649915385553544
+98,rhinoplasty,nose width,v4 anatomy + mask,-0.003720306480257729,0.011649915385553544
+98,rhinoplasty,nose width,Stage 2 + mask,0.00022958343490009359,0.011649915385553544
+104,rhinoplasty,nose width,v4 selected layers,0.003276817635689544,0.034864070565224226
+104,rhinoplasty,nose width,v4 anatomy layers,0.011627906976744151,0.034864070565224226
+104,rhinoplasty,nose width,Stage 2,0.0,0.034864070565224226
+104,rhinoplasty,nose width,v4 selected + mask,0.0002641342505260158,0.034864070565224226
+104,rhinoplasty,nose width,v4 anatomy + mask,0.014774281805745526,0.034864070565224226
+104,rhinoplasty,nose width,Stage 2 + mask,0.0002468240745682193,0.034864070565224226
+109,rhinoplasty,nose width,v4 selected layers,0.0,-0.019030811222637833
+109,rhinoplasty,nose width,v4 anatomy layers,1.9202611573454487e-05,-0.019030811222637833
+109,rhinoplasty,nose width,Stage 2,0.003494975924388466,-0.019030811222637833
+109,rhinoplasty,nose width,v4 selected + mask,0.0,-0.019030811222637833
+109,rhinoplasty,nose width,v4 anatomy + mask,0.0,-0.019030811222637833
+109,rhinoplasty,nose width,Stage 2 + mask,-0.0034181773344115762,-0.019030811222637833
+110,rhinoplasty,nose width,v4 selected layers,-0.008736805441022955,0.025743675511404274
+110,rhinoplasty,nose width,v4 anatomy layers,-0.011609805724623085,0.025743675511404274
+110,rhinoplasty,nose width,Stage 2,-0.000246902995795828,0.025743675511404274
+110,rhinoplasty,nose width,v4 selected + mask,0.0027741503331310535,0.025743675511404274
+110,rhinoplasty,nose width,v4 anatomy + mask,0.0027566882097860845,0.025743675511404274
+110,rhinoplasty,nose width,Stage 2 + mask,-0.000246902995795828,0.025743675511404274
+117,rhinoplasty,nose width,v4 selected layers,0.0,0.022206448648429744
+117,rhinoplasty,nose width,v4 anatomy layers,-0.011111111111111127,0.022206448648429744
+117,rhinoplasty,nose width,Stage 2,0.0,0.022206448648429744
+117,rhinoplasty,nose width,v4 selected + mask,-0.011111111111111127,0.022206448648429744
+117,rhinoplasty,nose width,v4 anatomy + mask,0.0,0.022206448648429744
+117,rhinoplasty,nose width,Stage 2 + mask,0.0,0.022206448648429744
+125,rhinoplasty,nose width,v4 selected layers,1.7830996461021265e-05,0.00021358306643781688
+125,rhinoplasty,nose width,v4 anatomy layers,-0.01109328011465005,0.00021358306643781688
+125,rhinoplasty,nose width,Stage 2,1.7830996461021265e-05,0.00021358306643781688
+125,rhinoplasty,nose width,v4 selected + mask,0.0,0.00021358306643781688
+125,rhinoplasty,nose width,v4 anatomy + mask,-0.011110425303554938,0.00021358306643781688
+125,rhinoplasty,nose width,Stage 2 + mask,0.0,0.00021358306643781688
+126,rhinoplasty,nose width,v4 selected layers,0.014890282131661436,0.0
+126,rhinoplasty,nose width,v4 anatomy layers,0.011363636363636354,0.0
+126,rhinoplasty,nose width,Stage 2,-0.00333815277518551,0.0
+126,rhinoplasty,nose width,v4 selected + mask,0.011343828223790764,0.0
+126,rhinoplasty,nose width,v4 anatomy + mask,0.014890282131661436,0.0
+126,rhinoplasty,nose width,Stage 2 + mask,0.011363636363636354,0.0
+134,lip filler,lip height,v4 selected layers,0.006355928809309519,0.008981333280766252
+134,lip filler,lip height,v4 anatomy layers,0.020655595998148618,0.008981333280766252
+134,lip filler,lip height,Stage 2,0.029292827260956084,0.008981333280766252
+134,lip filler,lip height,v4 selected + mask,0.009028475036004763,0.008981333280766252
+134,lip filler,lip height,v4 anatomy + mask,0.023527783600723384,0.008981333280766252
+134,lip filler,lip height,Stage 2 + mask,0.032282716960292474,0.008981333280766252
+136,lip filler,lip height,v4 selected layers,-0.007135410995761926,0.04573742681026188
+136,lip filler,lip height,v4 anatomy layers,0.02272580545765454,0.04573742681026188
+136,lip filler,lip height,Stage 2,0.04846751993030049,0.04573742681026188
+136,lip filler,lip height,v4 selected + mask,0.002557797683886448,0.04573742681026188
+136,lip filler,lip height,v4 anatomy + mask,0.02272580545765454,0.04573742681026188
+136,lip filler,lip height,Stage 2 + mask,0.0343726034309329,0.04573742681026188
+138,lip filler,lip height,v4 selected layers,-0.004326370392841727,0.056207087872420985
+138,lip filler,lip height,v4 anatomy layers,0.021080056775608175,0.056207087872420985
+138,lip filler,lip height,Stage 2,0.021080056775608175,0.056207087872420985
+138,lip filler,lip height,v4 selected + mask,-0.004326370392841727,0.056207087872420985
+138,lip filler,lip height,v4 anatomy + mask,0.018674282918350743,0.056207087872420985
+138,lip filler,lip height,Stage 2 + mask,0.023527783600723384,0.056207087872420985
+148,lip filler,lip height,v4 selected layers,0.011362902728827284,0.00032861880519949316
+148,lip filler,lip height,v4 anatomy layers,0.020186852004704686,0.00032861880519949316
+148,lip filler,lip height,Stage 2,0.03167526857753861,0.00032861880519949316
+148,lip filler,lip height,v4 selected + mask,0.009246375492799608,0.00032861880519949316
+148,lip filler,lip height,v4 anatomy + mask,0.020467575538421406,0.00032861880519949316
+148,lip filler,lip height,Stage 2 + mask,0.0201726683267707,0.00032861880519949316
+152,face lift,lower-face width,v4 selected layers,0.01163960137768183,-0.02391035455894941
+152,face lift,lower-face width,v4 anatomy layers,0.012265926888155532,-0.02391035455894941
+152,face lift,lower-face width,Stage 2,-0.019761419616624032,-0.02391035455894941
+152,face lift,lower-face width,v4 selected + mask,0.012169708513991795,-0.02391035455894941
+152,face lift,lower-face width,v4 anatomy + mask,0.012169708513991795,-0.02391035455894941
+152,face lift,lower-face width,Stage 2 + mask,0.03560415232790892,-0.02391035455894941
+179,forehead botox,brow height,v4 selected layers,0.0004824612073349166,-0.03051958177764108
+179,forehead botox,brow height,v4 anatomy layers,-0.007524737833432993,-0.03051958177764108
+179,forehead botox,brow height,Stage 2,0.0013249498453296038,-0.03051958177764108
+179,forehead botox,brow height,v4 selected + mask,-7.623370572029664e-06,-0.03051958177764108
+179,forehead botox,brow height,v4 anatomy + mask,-0.01214108772600464,-0.03051958177764108
+179,forehead botox,brow height,Stage 2 + mask,0.006048524495531005,-0.03051958177764108
+185,forehead botox,brow height,v4 selected layers,0.011078536586591525,0.019933600502143045
+185,forehead botox,brow height,v4 anatomy layers,0.011078536586591525,0.019933600502143045
+185,forehead botox,brow height,Stage 2,0.007986484097295021,0.019933600502143045
+185,forehead botox,brow height,v4 selected + mask,0.011649376274896428,0.019933600502143045
+185,forehead botox,brow height,v4 anatomy + mask,0.01166708253722254,0.019933600502143045
+185,forehead botox,brow height,Stage 2 + mask,0.01166708253722254,0.019933600502143045
+185,face lift,lower-face width,v4 selected layers,0.01135999644091279,0.004182027629698437
+185,face lift,lower-face width,v4 anatomy layers,0.022720053518543448,0.004182027629698437
+185,face lift,lower-face width,Stage 2,-0.0043009150347006475,0.004182027629698437
+185,face lift,lower-face width,v4 selected + mask,0.0223953161032886,0.004182027629698437
+185,face lift,lower-face width,v4 anatomy + mask,0.022483364506777903,0.004182027629698437
+185,face lift,lower-face width,Stage 2 + mask,0.022483364506777903,0.004182027629698437
+208,rhinoplasty,nose width,v4 selected layers,0.014869783117299973,0.04916906386258396
+208,rhinoplasty,nose width,v4 anatomy layers,0.0033762894664908782,0.04916906386258396
+208,rhinoplasty,nose width,Stage 2,0.014890282131661436,0.04916906386258396
+208,rhinoplasty,nose width,v4 selected + mask,0.0033762894664908782,0.04916906386258396
+208,rhinoplasty,nose width,v4 anatomy + mask,0.003396029258098232,0.04916906386258396
+208,rhinoplasty,nose width,Stage 2 + mask,0.003396029258098232,0.04916906386258396
+209,rhinoplasty,nose width,v4 selected layers,0.011362902728827284,-0.029836248403714016
+209,rhinoplasty,nose width,v4 anatomy layers,0.0,-0.029836248403714016
+209,rhinoplasty,nose width,Stage 2,0.011362902728827284,-0.029836248403714016
+209,rhinoplasty,nose width,v4 selected + mask,0.0,-0.029836248403714016
+209,rhinoplasty,nose width,v4 anatomy + mask,0.0,-0.029836248403714016
+209,rhinoplasty,nose width,Stage 2 + mask,0.007476096161009083,-0.029836248403714016
+210,rhinoplasty,nose width,v4 selected layers,2.3548147722263213e-05,0.011487704936900656
+210,rhinoplasty,nose width,v4 anatomy layers,-0.00018533072939874717,0.011487704936900656
+210,rhinoplasty,nose width,Stage 2,-0.00016179482402078893,0.011487704936900656
+210,rhinoplasty,nose width,v4 selected + mask,2.3548147722263213e-05,0.011487704936900656
+210,rhinoplasty,nose width,v4 anatomy + mask,2.3548147722263213e-05,0.011487704936900656
+210,rhinoplasty,nose width,Stage 2 + mask,-0.011656047697583993,0.011487704936900656
+217,lip filler,lip height,v4 selected layers,-0.0015407598504866837,0.024945851131345537
+217,lip filler,lip height,v4 anatomy layers,0.018760184251592787,0.024945851131345537
+217,lip filler,lip height,Stage 2,0.020897878909460682,0.024945851131345537
+217,lip filler,lip height,v4 selected + mask,-0.0019148528481628957,0.024945851131345537
+217,lip filler,lip height,v4 anatomy + mask,0.020555638896403272,0.024945851131345537
+217,lip filler,lip height,Stage 2 + mask,0.007681120644050965,0.024945851131345537
+218,lip filler,lip height,v4 selected layers,-0.002063773803136354,0.018918803828460423
+218,lip filler,lip height,v4 anatomy layers,-0.002063773803136354,0.018918803828460423
+218,lip filler,lip height,Stage 2,0.009575923392612845,0.018918803828460423
+218,lip filler,lip height,v4 selected + mask,-1.2211229868636098e-05,0.018918803828460423
+218,lip filler,lip height,v4 anatomy + mask,-1.2211229868636098e-05,0.018918803828460423
+218,lip filler,lip height,Stage 2 + mask,-0.002063773803136354,0.018918803828460423
+219,forehead botox,brow height,v4 selected layers,-0.01770327035143862,0.029262545729165063
+219,forehead botox,brow height,v4 anatomy layers,-0.011806780311613585,0.029262545729165063
+219,forehead botox,brow height,Stage 2,-0.011806780311613585,0.029262545729165063
+219,forehead botox,brow height,v4 selected + mask,-0.011806780311613585,0.029262545729165063
+219,forehead botox,brow height,v4 anatomy + mask,-0.01770327035143862,0.029262545729165063
+219,forehead botox,brow height,Stage 2 + mask,0.0,0.029262545729165063
+228,forehead botox,brow height,v4 selected layers,0.005556801224107233,0.003410547315127882
+228,forehead botox,brow height,v4 anatomy layers,0.005556801224107233,0.003410547315127882
+228,forehead botox,brow height,Stage 2,0.0,0.003410547315127882
+228,forehead botox,brow height,v4 selected + mask,0.005556801224107233,0.003410547315127882
+228,forehead botox,brow height,v4 anatomy + mask,1.4002554146741453e-06,0.003410547315127882
+228,forehead botox,brow height,Stage 2 + mask,-0.00577017508728489,0.003410547315127882
+231,face lift,lower-face width,v4 selected layers,-5.733376403016521e-05,-0.016771888578287264
+231,face lift,lower-face width,v4 anatomy layers,-5.733376403016521e-05,-0.016771888578287264
+231,face lift,lower-face width,Stage 2,-0.016647938324303224,-0.016771888578287264
+231,face lift,lower-face width,v4 selected + mask,-0.012393031793905607,-0.016771888578287264
+231,face lift,lower-face width,v4 anatomy + mask,-5.733376403016521e-05,-0.016771888578287264
+231,face lift,lower-face width,Stage 2 + mask,0.0,-0.016771888578287264
+251,blepharoplasty,eye opening,v4 selected layers,0.011611844076886715,-0.007405898623267584
+251,blepharoplasty,eye opening,v4 anatomy layers,0.011321105222635713,-0.007405898623267584
+251,blepharoplasty,eye opening,Stage 2,-0.00569194681763438,-0.007405898623267584
+251,blepharoplasty,eye opening,v4 selected + mask,0.00833869658259477,-0.007405898623267584
+251,blepharoplasty,eye opening,v4 anatomy + mask,0.011321105222635713,-0.007405898623267584
+251,blepharoplasty,eye opening,Stage 2 + mask,0.0028145792025006666,-0.007405898623267584
+251,face lift,lower-face width,v4 selected layers,-0.011363195322851238,0.014890855000071035
+251,face lift,lower-face width,v4 anatomy layers,-0.01144609930238727,0.014890855000071035
+251,face lift,lower-face width,Stage 2,0.033955234266607404,0.014890855000071035
+251,face lift,lower-face width,v4 selected + mask,-0.01144609930238727,0.014890855000071035
+251,face lift,lower-face width,v4 anatomy + mask,-0.01144609930238727,0.014890855000071035
+251,face lift,lower-face width,Stage 2 + mask,0.022641308656851322,0.014890855000071035
+258,blepharoplasty,eye opening,v4 selected layers,0.008559788152400646,-0.015501623285954044
+258,blepharoplasty,eye opening,v4 anatomy layers,0.011445904597096226,-0.015501623285954044
+258,blepharoplasty,eye opening,Stage 2,0.008583353568338628,-0.015501623285954044
+258,blepharoplasty,eye opening,v4 selected + mask,0.011807390668795922,-0.015501623285954044
+258,blepharoplasty,eye opening,v4 anatomy + mask,0.008557638819282995,-0.015501623285954044
+258,blepharoplasty,eye opening,Stage 2 + mask,0.009303584032073695,-0.015501623285954044
+260,blepharoplasty,eye opening,v4 selected layers,0.002845019005046426,-0.012954923526705117
+260,blepharoplasty,eye opening,v4 anatomy layers,0.0015620104149432212,-0.012954923526705117
+260,blepharoplasty,eye opening,Stage 2,-0.011096977620275394,-0.012954923526705117
+260,blepharoplasty,eye opening,v4 selected + mask,0.0,-0.012954923526705117
+260,blepharoplasty,eye opening,v4 anatomy + mask,-0.0010714578713346273,-0.012954923526705117
+260,blepharoplasty,eye opening,Stage 2 + mask,-0.011280088644682884,-0.012954923526705117
+260,lip filler,lip height,v4 selected layers,0.0,0.010326518273660351
+260,lip filler,lip height,v4 anatomy layers,0.022698602323270284,0.010326518273660351
+260,lip filler,lip height,Stage 2,0.04395008567278705,0.010326518273660351
+260,lip filler,lip height,v4 selected + mask,0.012047318414773384,0.010326518273660351
+260,lip filler,lip height,v4 anatomy + mask,0.010821656745611585,0.010326518273660351
+260,lip filler,lip height,Stage 2 + mask,0.03218537979043409,0.010326518273660351
+264,blepharoplasty,eye opening,v4 selected layers,-0.0031275908756065035,-0.008161390185885325
+264,blepharoplasty,eye opening,v4 anatomy layers,-0.002962754154959432,-0.008161390185885325
+264,blepharoplasty,eye opening,Stage 2,-0.0029463567828864334,-0.008161390185885325
+264,blepharoplasty,eye opening,v4 selected + mask,0.0014369416239434357,-0.008161390185885325
+264,blepharoplasty,eye opening,v4 anatomy + mask,-0.003119228967047652,-0.008161390185885325
+264,blepharoplasty,eye opening,Stage 2 + mask,-0.0031111935035335048,-0.008161390185885325
+270,forehead botox,brow height,v4 selected layers,0.009242686723676036,-0.0083822079324338
+270,forehead botox,brow height,v4 anatomy layers,0.011729275789649413,-0.0083822079324338
+270,forehead botox,brow height,Stage 2,0.01174313910641181,-0.0083822079324338
+270,forehead botox,brow height,v4 selected + mask,0.011570278130374145,-0.0083822079324338
+270,forehead botox,brow height,v4 anatomy + mask,0.01174313910641181,-0.0083822079324338
+270,forehead botox,brow height,Stage 2 + mask,0.003981809576412643,-0.0083822079324338
+270,blepharoplasty,eye opening,v4 selected layers,0.007399212531543617,-0.021756901630919326
+270,blepharoplasty,eye opening,v4 anatomy layers,0.0001765476855658532,-0.021756901630919326
+270,blepharoplasty,eye opening,Stage 2,-0.0003662220488149931,-0.021756901630919326
+270,blepharoplasty,eye opening,v4 selected + mask,0.0031040739356982816,-0.021756901630919326
+270,blepharoplasty,eye opening,v4 anatomy + mask,0.0027378518868832885,-0.021756901630919326
+270,blepharoplasty,eye opening,Stage 2 + mask,0.0070772059144656035,-0.021756901630919326
+270,face lift,lower-face width,v4 selected layers,0.007722692930985264,-0.07390502117684505
+270,face lift,lower-face width,v4 anatomy layers,0.0352479020762948,-0.07390502117684505
+270,face lift,lower-face width,Stage 2,-0.011713107287716573,-0.07390502117684505
+270,face lift,lower-face width,v4 selected + mask,0.0,-0.07390502117684505
+270,face lift,lower-face width,v4 anatomy + mask,0.0117647058823529,-0.07390502117684505
+270,face lift,lower-face width,Stage 2 + mask,-0.03893623818996983,-0.07390502117684505
+280,blepharoplasty,eye opening,v4 selected layers,0.0028292657308256475,0.003454838662549392
+280,blepharoplasty,eye opening,v4 anatomy layers,0.003937626779690881,0.003454838662549392
+280,blepharoplasty,eye opening,Stage 2,-0.0011016796719368616,0.003454838662549392
+280,blepharoplasty,eye opening,v4 selected + mask,0.003990142940702324,0.003454838662549392
+280,blepharoplasty,eye opening,v4 anatomy + mask,-0.0022735319417711147,0.003454838662549392
+280,blepharoplasty,eye opening,Stage 2 + mask,0.008120065060565132,0.003454838662549392
+280,face lift,lower-face width,v4 selected layers,0.0,0.1907685758018529
+280,face lift,lower-face width,v4 anatomy layers,0.025682095939564498,0.1907685758018529
+280,face lift,lower-face width,Stage 2,0.04353131660272358,0.1907685758018529
+280,face lift,lower-face width,v4 selected + mask,0.025851747850865303,0.1907685758018529
+280,face lift,lower-face width,v4 anatomy + mask,0.0,0.1907685758018529
+280,face lift,lower-face width,Stage 2 + mask,0.05790985674856319,0.1907685758018529
+286,blepharoplasty,eye opening,v4 selected layers,0.0028409090909090884,0.02740005920130996
+286,blepharoplasty,eye opening,v4 anatomy layers,0.0,0.02740005920130996
+286,blepharoplasty,eye opening,Stage 2,0.0010818800207495899,0.02740005920130996
+286,blepharoplasty,eye opening,v4 selected + mask,0.005681818181818177,0.02740005920130996
+286,blepharoplasty,eye opening,v4 anatomy + mask,0.005681818181818177,0.02740005920130996
+286,blepharoplasty,eye opening,Stage 2 + mask,0.0028409090909090884,0.02740005920130996
+324,lip filler,lip height,v4 selected layers,-0.009796238244514116,0.013602254256844498
+324,lip filler,lip height,v4 anatomy layers,0.01319226750261232,0.013602254256844498
+324,lip filler,lip height,Stage 2,0.022727272727272707,0.013602254256844498
+324,lip filler,lip height,v4 selected + mask,0.0,0.013602254256844498
+324,lip filler,lip height,v4 anatomy + mask,0.001698014629049116,0.013602254256844498
+324,lip filler,lip height,Stage 2 + mask,0.034079170933963565,0.013602254256844498
+328,forehead botox,brow height,v4 selected layers,-0.005747126436781602,-0.010820443858484546
+328,forehead botox,brow height,v4 anatomy layers,-0.011494252873563204,-0.010820443858484546
+328,forehead botox,brow height,Stage 2,-0.019231284389669562,-0.010820443858484546
+328,forehead botox,brow height,v4 selected + mask,-0.011494252873563204,-0.010820443858484546
+328,forehead botox,brow height,v4 anatomy + mask,-0.011494252873563204,-0.010820443858484546
+328,forehead botox,brow height,Stage 2 + mask,-0.011325365713066665,-0.010820443858484546
+342,lip filler,lip height,v4 selected layers,-0.00242930255240556,0.06469094924039842
+342,lip filler,lip height,v4 anatomy layers,0.020014500269933677,0.06469094924039842
+342,lip filler,lip height,Stage 2,0.020014500269933677,0.06469094924039842
+342,lip filler,lip height,v4 selected + mask,-0.00242930255240556,0.06469094924039842
+342,lip filler,lip height,v4 anatomy + mask,-0.0002988362550050694,0.06469094924039842
+342,lip filler,lip height,Stage 2 + mask,0.02269884603622946,0.06469094924039842
+347,jaw reshaping,lower-face width,v4 selected layers,0.011807071787737433,0.05830920752723601
+347,jaw reshaping,lower-face width,v4 anatomy layers,0.046683602422604276,0.05830920752723601
+347,jaw reshaping,lower-face width,Stage 2,0.0794809207621523,0.05830920752723601
+347,jaw reshaping,lower-face width,v4 selected + mask,0.013133407413413956,0.05830920752723601
+347,jaw reshaping,lower-face width,v4 anatomy + mask,0.04650920561570149,0.05830920752723601
+347,jaw reshaping,lower-face width,Stage 2 + mask,0.09548218461916469,0.05830920752723601
+347,lip filler,lip height,v4 selected layers,0.011305158403256438,0.034560972356744796
+347,lip filler,lip height,v4 anatomy layers,0.011610944338610457,0.034560972356744796
+347,lip filler,lip height,Stage 2,0.043231786162916924,0.034560972356744796
+347,lip filler,lip height,v4 selected + mask,0.0021396317274698373,0.034560972356744796
+347,lip filler,lip height,v4 anatomy + mask,0.011305158403256438,0.034560972356744796
+347,lip filler,lip height,Stage 2 + mask,0.037433749374528674,0.034560972356744796
+371,rhinoplasty,nose width,v4 selected layers,0.0,0.04547215268996374
+371,rhinoplasty,nose width,v4 anatomy layers,0.0,0.04547215268996374
+371,rhinoplasty,nose width,Stage 2,0.0031524034736628015,0.04547215268996374
+371,rhinoplasty,nose width,v4 selected + mask,0.0,0.04547215268996374
+371,rhinoplasty,nose width,v4 anatomy + mask,0.0,0.04547215268996374
+371,rhinoplasty,nose width,Stage 2 + mask,-0.011115999733031456,0.04547215268996374
+399,rhinoplasty,nose width,v4 selected layers,0.0,-0.007730618368170794
+399,rhinoplasty,nose width,v4 anatomy layers,-0.00019833722671469545,-0.007730618368170794
+399,rhinoplasty,nose width,Stage 2,0.0,-0.007730618368170794
+399,rhinoplasty,nose width,v4 selected + mask,1.921485423428404e-05,-0.007730618368170794
+399,rhinoplasty,nose width,v4 anatomy + mask,-0.00017913461514124096,-0.007730618368170794
+399,rhinoplasty,nose width,Stage 2 + mask,-0.00019833722671469545,-0.007730618368170794
+399,lip filler,lip height,v4 selected layers,0.0,0.013731657246846274
+399,lip filler,lip height,v4 anatomy layers,0.02222085060710985,0.013731657246846274
+399,lip filler,lip height,Stage 2,0.03333127591066476,0.013731657246846274
+399,lip filler,lip height,v4 selected + mask,0.00029132053446598305,0.013731657246846274
+399,lip filler,lip height,v4 anatomy + mask,1.3716151123888132e-05,0.013731657246846274
+399,lip filler,lip height,Stage 2 + mask,0.022473229979119713,0.013731657246846274
+425,jaw reshaping,lower-face width,v4 selected layers,-0.024338454981516433,-0.006024616543571559
+425,jaw reshaping,lower-face width,v4 anatomy layers,-0.012082686907237239,-0.006024616543571559
+425,jaw reshaping,lower-face width,Stage 2,-0.03006664348013377,-0.006024616543571559
+425,jaw reshaping,lower-face width,v4 selected + mask,-0.018215203475339115,-0.006024616543571559
+425,jaw reshaping,lower-face width,v4 anatomy + mask,0.0,-0.006024616543571559
+425,jaw reshaping,lower-face width,Stage 2 + mask,-0.03026252189011247,-0.006024616543571559
+426,jaw reshaping,lower-face width,v4 selected layers,0.0,0.0028638311939841454
+426,jaw reshaping,lower-face width,v4 anatomy layers,-0.011427731233409899,0.0028638311939841454
+426,jaw reshaping,lower-face width,Stage 2,0.003010373279530798,0.0028638311939841454
+426,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.0028638311939841454
+426,jaw reshaping,lower-face width,v4 anatomy + mask,-0.0003830706023262298,0.0028638311939841454
+426,jaw reshaping,lower-face width,Stage 2 + mask,-0.00023940578635883725,0.0028638311939841454
+428,jaw reshaping,lower-face width,v4 selected layers,0.0,-0.005480255219755259
+428,jaw reshaping,lower-face width,v4 anatomy layers,0.0,-0.005480255219755259
+428,jaw reshaping,lower-face width,Stage 2,0.011492297196313173,-0.005480255219755259
+428,jaw reshaping,lower-face width,v4 selected + mask,0.0,-0.005480255219755259
+428,jaw reshaping,lower-face width,v4 anatomy + mask,0.011232100305683224,-0.005480255219755259
+428,jaw reshaping,lower-face width,Stage 2 + mask,0.01193159691232859,-0.005480255219755259
+441,face lift,lower-face width,v4 selected layers,0.02617093297185047,-0.031142081065790972
+441,face lift,lower-face width,v4 anatomy layers,0.01116546375631211,-0.031142081065790972
+441,face lift,lower-face width,Stage 2,-0.0033809815200842586,-0.031142081065790972
+441,face lift,lower-face width,v4 selected + mask,0.010981832904242594,-0.031142081065790972
+441,face lift,lower-face width,v4 anatomy + mask,0.022221463305427624,-0.031142081065790972
+441,face lift,lower-face width,Stage 2 + mask,0.02250200704521288,-0.031142081065790972
+441,lip filler,lip height,v4 selected layers,0.013563642064091913,0.055055138042125834
+441,lip filler,lip height,v4 anatomy layers,0.022209877686210716,0.055055138042125834
+441,lip filler,lip height,Stage 2,0.05297752059606678,0.055055138042125834
+441,lip filler,lip height,v4 selected + mask,0.011099452382655806,0.055055138042125834
+441,lip filler,lip height,v4 anatomy + mask,0.02253062641466605,0.055055138042125834
+441,lip filler,lip height,Stage 2 + mask,0.05554115359687545,0.055055138042125834
+442,jaw reshaping,lower-face width,v4 selected layers,0.0,0.04096030586699739
+442,jaw reshaping,lower-face width,v4 anatomy layers,-0.003849384798060518,0.04096030586699739
+442,jaw reshaping,lower-face width,Stage 2,-0.015132948978503924,0.04096030586699739
+442,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.04096030586699739
+442,jaw reshaping,lower-face width,v4 anatomy + mask,-0.014940895399455423,0.04096030586699739
+442,jaw reshaping,lower-face width,Stage 2 + mask,-0.015084932953447483,0.04096030586699739
+443,jaw reshaping,lower-face width,v4 selected layers,0.023092395453335524,0.02315023750521994
+443,jaw reshaping,lower-face width,v4 anatomy layers,0.011490758835366988,0.02315023750521994
+443,jaw reshaping,lower-face width,Stage 2,0.011370839194199123,0.02315023750521994
+443,jaw reshaping,lower-face width,v4 selected + mask,0.011370839194199123,0.02315023750521994
+443,jaw reshaping,lower-face width,v4 anatomy + mask,0.010938669966839454,0.02315023750521994
+443,jaw reshaping,lower-face width,Stage 2 + mask,0.02239494524407526,0.02315023750521994
+451,forehead botox,brow height,v4 selected layers,0.0022285206688808235,-0.03381983199971608
+451,forehead botox,brow height,v4 anatomy layers,-0.009133726674293824,-0.03381983199971608
+451,forehead botox,brow height,Stage 2,-0.0007623474111853878,-0.03381983199971608
+451,forehead botox,brow height,v4 selected + mask,0.0,-0.03381983199971608
+451,forehead botox,brow height,v4 anatomy + mask,-0.008993373766700619,-0.03381983199971608
+451,forehead botox,brow height,Stage 2 + mask,0.002509896847333326,-0.03381983199971608
+467,chin filler,chin height,v4 selected layers,0.003373526075082456,0.019406727187505524
+467,chin filler,chin height,v4 anatomy layers,0.0,0.019406727187505524
+467,chin filler,chin height,Stage 2,0.011608425489891105,0.019406727187505524
+467,chin filler,chin height,v4 selected + mask,-0.011115999733031456,0.019406727187505524
+467,chin filler,chin height,v4 anatomy + mask,0.003373526075082456,0.019406727187505524
+467,chin filler,chin height,Stage 2 + mask,0.003373526075082456,0.019406727187505524
+470,chin filler,chin height,v4 selected layers,-0.010630999164688959,0.008936617860484497
+470,chin filler,chin height,v4 anatomy layers,0.0,0.008936617860484497
+470,chin filler,chin height,Stage 2,0.0004625171544630491,0.008936617860484497
+470,chin filler,chin height,v4 selected + mask,-0.011106704563500214,0.008936617860484497
+470,chin filler,chin height,v4 anatomy + mask,0.0,0.008936617860484497
+470,chin filler,chin height,Stage 2 + mask,0.011106942621169735,0.008936617860484497
+479,face slimming,lower-face width,v4 selected layers,-0.031604295920028,-0.07270610592022364
+479,face slimming,lower-face width,v4 anatomy layers,-0.03151474690099132,-0.07270610592022364
+479,face slimming,lower-face width,Stage 2,-0.034969593805762145,-0.07270610592022364
+479,face slimming,lower-face width,v4 selected + mask,-0.01978741469122447,-0.07270610592022364
+479,face slimming,lower-face width,v4 anatomy + mask,-0.03488234264459056,-0.07270610592022364
+479,face slimming,lower-face width,Stage 2 + mask,-0.023254903299985807,-0.07270610592022364
+480,face slimming,lower-face width,v4 selected layers,-0.04931106525416795,-0.07869130471294983
+480,face slimming,lower-face width,v4 anatomy layers,-0.02936486210640754,-0.07869130471294983
+480,face slimming,lower-face width,Stage 2,-0.00650236443324137,-0.07869130471294983
+480,face slimming,lower-face width,v4 selected + mask,-0.018002337970637328,-0.07869130471294983
+480,face slimming,lower-face width,v4 anatomy + mask,-0.018002337970637328,-0.07869130471294983
+480,face slimming,lower-face width,Stage 2 + mask,-0.03781363711874164,-0.07869130471294983
+484,face slimming,lower-face width,v4 selected layers,-0.04526195527891552,-0.04148693031501538
+484,face slimming,lower-face width,v4 anatomy layers,-0.03404316356252379,-0.04148693031501538
+484,face slimming,lower-face width,Stage 2,-0.022537891938409382,-0.04148693031501538
+484,face slimming,lower-face width,v4 selected + mask,-0.03389993709062478,-0.04148693031501538
+484,face slimming,lower-face width,v4 anatomy + mask,-0.04540639531750612,-0.04148693031501538
+484,face slimming,lower-face width,Stage 2 + mask,-0.03389993709062478,-0.04148693031501538
+491,chin filler,chin height,v4 selected layers,0.012190235742909006,0.0006933480846579854
+491,chin filler,chin height,v4 anatomy layers,-0.011308909901820152,0.0006933480846579854
+491,chin filler,chin height,Stage 2,-0.004179728317659337,0.0006933480846579854
+491,chin filler,chin height,v4 selected + mask,0.00017955387545104395,0.0006933480846579854
+491,chin filler,chin height,v4 anatomy + mask,0.00445857301300312,0.0006933480846579854
+491,chin filler,chin height,Stage 2 + mask,-0.01554336468129569,0.0006933480846579854
+491,face slimming,lower-face width,v4 selected layers,-0.0459751452033188,0.023300005513656297
+491,face slimming,lower-face width,v4 anatomy layers,-0.03453361715095604,0.023300005513656297
+491,face slimming,lower-face width,Stage 2,-0.0033970482367271515,0.023300005513656297
+491,face slimming,lower-face width,v4 selected + mask,-0.05746890990492326,0.023300005513656297
+491,face slimming,lower-face width,v4 anatomy + mask,-0.01977881277041038,0.023300005513656297
+491,face slimming,lower-face width,Stage 2 + mask,-0.0033970482367271515,0.023300005513656297
+495,face slimming,lower-face width,v4 selected layers,-0.06064760486055554,-0.11994737956438395
+495,face slimming,lower-face width,v4 anatomy layers,-0.07174034273743746,-0.11994737956438395
+495,face slimming,lower-face width,Stage 2,-0.0718240384564508,-0.11994737956438395
+495,face slimming,lower-face width,v4 selected + mask,-0.06064760486055554,-0.11994737956438395
+495,face slimming,lower-face width,v4 anatomy + mask,-0.07188315985424598,-0.11994737956438395
+495,face slimming,lower-face width,Stage 2 + mask,-0.07174034273743746,-0.11994737956438395
+511,forehead botox,brow height,v4 selected layers,-0.0020617594485596857,0.011680718039225046
+511,forehead botox,brow height,v4 anatomy layers,-0.0131511482683013,0.011680718039225046
+511,forehead botox,brow height,Stage 2,-0.003550984584163308,0.011680718039225046
+511,forehead botox,brow height,v4 selected + mask,0.0,0.011680718039225046
+511,forehead botox,brow height,v4 anatomy + mask,-0.011225656314859556,0.011680718039225046
+511,forehead botox,brow height,Stage 2 + mask,-0.00559601116603084,0.011680718039225046
+532,jaw reshaping,lower-face width,v4 selected layers,-0.01108504463606308,0.11230983491985191
+532,jaw reshaping,lower-face width,v4 anatomy layers,0.025741908464284924,0.11230983491985191
+532,jaw reshaping,lower-face width,Stage 2,0.0001491352475033736,0.11230983491985191
+532,jaw reshaping,lower-face width,v4 selected + mask,-0.010834307021297063,0.11230983491985191
+532,jaw reshaping,lower-face width,v4 anatomy + mask,0.011383346267197947,0.11230983491985191
+532,jaw reshaping,lower-face width,Stage 2 + mask,-0.01108504463606308,0.11230983491985191
+532,chin filler,chin height,v4 selected layers,0.0005260437820062691,0.04492432610757274
+532,chin filler,chin height,v4 anatomy layers,0.004619817924468306,0.04492432610757274
+532,chin filler,chin height,Stage 2,0.0005260437820062691,0.04492432610757274
+532,chin filler,chin height,v4 selected + mask,0.0005260437820062691,0.04492432610757274
+532,chin filler,chin height,v4 anatomy + mask,0.011740778904144267,0.04492432610757274
+532,chin filler,chin height,Stage 2 + mask,0.0005260437820062691,0.04492432610757274
+552,jaw reshaping,lower-face width,v4 selected layers,0.0,-0.04346957960996467
+552,jaw reshaping,lower-face width,v4 anatomy layers,-0.024042115504707473,-0.04346957960996467
+552,jaw reshaping,lower-face width,Stage 2,0.04824425814734967,-0.04346957960996467
+552,jaw reshaping,lower-face width,v4 selected + mask,0.0,-0.04346957960996467
+552,jaw reshaping,lower-face width,v4 anatomy + mask,-0.024042115504707473,-0.04346957960996467
+552,jaw reshaping,lower-face width,Stage 2 + mask,0.05324092741318154,-0.04346957960996467
+556,jaw reshaping,lower-face width,v4 selected layers,0.0,0.041675768624366505
+556,jaw reshaping,lower-face width,v4 anatomy layers,0.02257274898755801,0.041675768624366505
+556,jaw reshaping,lower-face width,Stage 2,0.045382800030296044,0.041675768624366505
+556,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.041675768624366505
+556,jaw reshaping,lower-face width,v4 anatomy + mask,0.02257274898755801,0.041675768624366505
+556,jaw reshaping,lower-face width,Stage 2 + mask,0.03401958956611639,0.041675768624366505
+566,lip filler,lip height,v4 selected layers,0.011375374520581877,0.05441598377279336
+566,lip filler,lip height,v4 anatomy layers,0.02044074734999965,0.05441598377279336
+566,lip filler,lip height,Stage 2,0.04573550615976016,0.05441598377279336
+566,lip filler,lip height,v4 selected + mask,0.011375374520581877,0.05441598377279336
+566,lip filler,lip height,v4 anatomy + mask,0.022739010884218258,0.05441598377279336
+566,lip filler,lip height,Stage 2 + mask,0.045466283611490965,0.05441598377279336
+576,rhinoplasty,nose width,v4 selected layers,0.007397377566302321,-0.06523256338072114
+576,rhinoplasty,nose width,v4 anatomy layers,-0.0040190348316470614,-0.06523256338072114
+576,rhinoplasty,nose width,Stage 2,-0.003831832719925654,-0.06523256338072114
+576,rhinoplasty,nose width,v4 selected + mask,-0.011335089896800488,-0.06523256338072114
+576,rhinoplasty,nose width,v4 anatomy + mask,-0.00018932913532127005,-0.06523256338072114
+576,rhinoplasty,nose width,Stage 2 + mask,-0.015060627117563175,-0.06523256338072114
+586,rhinoplasty,nose width,v4 selected layers,0.0,-0.03119872536310636
+586,rhinoplasty,nose width,v4 anatomy layers,-6.374944541848171e-05,-0.03119872536310636
+586,rhinoplasty,nose width,Stage 2,-0.02298698730161819,-0.03119872536310636
+586,rhinoplasty,nose width,v4 selected + mask,2.1258237115573397e-05,-0.03119872536310636
+586,rhinoplasty,nose width,v4 anatomy + mask,-0.023046183215221006,-0.03119872536310636
+586,rhinoplasty,nose width,Stage 2 + mask,-0.02298698730161819,-0.03119872536310636
+588,blepharoplasty,eye opening,v4 selected layers,0.002848246943773197,0.0050829293069299675
+588,blepharoplasty,eye opening,v4 anatomy layers,0.002848246943773197,0.0050829293069299675
+588,blepharoplasty,eye opening,Stage 2,0.0033768489637064497,0.0050829293069299675
+588,blepharoplasty,eye opening,v4 selected + mask,0.005702061282390633,0.0050829293069299675
+588,blepharoplasty,eye opening,v4 anatomy + mask,0.005702061282390633,0.0050829293069299675
+588,blepharoplasty,eye opening,Stage 2 + mask,0.002134972477251987,0.0050829293069299675
+592,blepharoplasty,eye opening,v4 selected layers,0.0,0.0061042653057839374
+592,blepharoplasty,eye opening,v4 anatomy layers,-0.0031077827593233576,0.0061042653057839374
+592,blepharoplasty,eye opening,Stage 2,-0.006215565518646701,0.0061042653057839374
+592,blepharoplasty,eye opening,v4 selected + mask,0.0,0.0061042653057839374
+592,blepharoplasty,eye opening,v4 anatomy + mask,0.0,0.0061042653057839374
+592,blepharoplasty,eye opening,Stage 2 + mask,0.0005129978723608236,0.0061042653057839374
+593,blepharoplasty,eye opening,v4 selected layers,-0.0028250746557214046,-0.005942177417170819
+593,blepharoplasty,eye opening,v4 anatomy layers,0.0011767318670651422,-0.005942177417170819
+593,blepharoplasty,eye opening,Stage 2,0.0,-0.005942177417170819
+593,blepharoplasty,eye opening,v4 selected + mask,0.0013124225231648246,-0.005942177417170819
+593,blepharoplasty,eye opening,v4 anatomy + mask,-0.004554562624266664,-0.005942177417170819
+593,blepharoplasty,eye opening,Stage 2 + mask,0.0025520722392207845,-0.005942177417170819
+622,forehead botox,brow height,v4 selected layers,-0.0056046490491837575,0.03540600117901688
+622,forehead botox,brow height,v4 anatomy layers,-0.011432941936199342,0.03540600117901688
+622,forehead botox,brow height,Stage 2,0.0005587054609474673,0.03540600117901688
+622,forehead botox,brow height,v4 selected + mask,0.0019173452744109531,0.03540600117901688
+622,forehead botox,brow height,v4 anatomy + mask,-0.010624498621584016,0.03540600117901688
+622,forehead botox,brow height,Stage 2 + mask,0.0,0.03540600117901688
+625,blepharoplasty,eye opening,v4 selected layers,0.015584848224430015,0.0021357090156759323
+625,blepharoplasty,eye opening,v4 anatomy layers,0.009429482470002179,0.0021357090156759323
+625,blepharoplasty,eye opening,Stage 2,0.0006712704644620399,0.0021357090156759323
+625,blepharoplasty,eye opening,v4 selected + mask,0.008195519603548918,0.0021357090156759323
+625,blepharoplasty,eye opening,v4 anatomy + mask,0.006351777501296035,0.0021357090156759323
+625,blepharoplasty,eye opening,Stage 2 + mask,0.004817661558754807,0.0021357090156759323
+641,blepharoplasty,eye opening,v4 selected layers,0.005277676014708341,-0.011286154893788439
+641,blepharoplasty,eye opening,v4 anatomy layers,0.0037912607362388384,-0.011286154893788439
+641,blepharoplasty,eye opening,Stage 2,0.0035620598786088586,-0.011286154893788439
+641,blepharoplasty,eye opening,v4 selected + mask,0.0024448630362066404,-0.011286154893788439
+641,blepharoplasty,eye opening,v4 anatomy + mask,0.0035620598786088586,-0.011286154893788439
+641,blepharoplasty,eye opening,Stage 2 + mask,0.0011247143714275126,-0.011286154893788439
+690,chin filler,chin height,v4 selected layers,-0.0036544547555326656,0.035289302981974524
+690,chin filler,chin height,v4 anatomy layers,-0.003422005278918283,0.035289302981974524
+690,chin filler,chin height,Stage 2,-0.0036544547555326656,0.035289302981974524
+690,chin filler,chin height,v4 selected + mask,-0.003422005278918283,0.035289302981974524
+690,chin filler,chin height,v4 anatomy + mask,-0.003422005278918283,0.035289302981974524
+690,chin filler,chin height,Stage 2 + mask,-0.003422005278918283,0.035289302981974524
+704,chin filler,chin height,v4 selected layers,0.01122589486101444,0.01421104203753426
+704,chin filler,chin height,v4 anatomy layers,0.014192701167306865,0.01421104203753426
+704,chin filler,chin height,Stage 2,0.04044446151847059,0.01421104203753426
+704,chin filler,chin height,v4 selected + mask,0.0,0.01421104203753426
+704,chin filler,chin height,v4 anatomy + mask,0.025774040503388107,0.01421104203753426
+704,chin filler,chin height,Stage 2 + mask,0.026428384146043038,0.01421104203753426
+708,chin filler,chin height,v4 selected layers,0.0,-0.022714642970998067
+708,chin filler,chin height,v4 anatomy layers,0.0,-0.022714642970998067
+708,chin filler,chin height,Stage 2,-0.0039601793716217415,-0.022714642970998067
+708,chin filler,chin height,v4 selected + mask,0.0,-0.022714642970998067
+708,chin filler,chin height,v4 anatomy + mask,0.0,-0.022714642970998067
+708,chin filler,chin height,Stage 2 + mask,-0.004141357332763829,-0.022714642970998067
+709,chin filler,chin height,v4 selected layers,0.011106704563500214,-0.029519718753865998
+709,chin filler,chin height,v4 anatomy layers,0.015602820195302736,-0.029519718753865998
+709,chin filler,chin height,Stage 2,0.006709404659869134,-0.029519718753865998
+709,chin filler,chin height,v4 selected + mask,0.004371321198504752,-0.029519718753865998
+709,chin filler,chin height,v4 anatomy + mask,-2.401305971899692e-05,-0.029519718753865998
+709,chin filler,chin height,Stage 2 + mask,0.0,-0.029519718753865998
+714,chin filler,chin height,v4 selected layers,-0.007114183480619485,0.004513723496124722
+714,chin filler,chin height,v4 anatomy layers,-0.00016417011520913904,0.004513723496124722
+714,chin filler,chin height,Stage 2,-0.00016417011520913904,0.004513723496124722
+714,chin filler,chin height,v4 selected + mask,-0.00016417011520913904,0.004513723496124722
+714,chin filler,chin height,v4 anatomy + mask,0.0,0.004513723496124722
+714,chin filler,chin height,Stage 2 + mask,-0.004573443416930945,0.004513723496124722
+715,chin filler,chin height,v4 selected layers,0.003129916406693467,0.026371899980687286
+715,chin filler,chin height,v4 anatomy layers,0.003129916406693467,0.026371899980687286
+715,chin filler,chin height,Stage 2,0.01475066995146107,0.026371899980687286
+715,chin filler,chin height,v4 selected + mask,0.0,0.026371899980687286
+715,chin filler,chin height,v4 anatomy + mask,-0.0006360561925580765,0.026371899980687286
+715,chin filler,chin height,Stage 2 + mask,-0.0006147844022137972,0.026371899980687286
+722,chin filler,chin height,v4 selected layers,0.004515509471103518,-0.03885201592247728
+722,chin filler,chin height,v4 anatomy layers,0.011621942997666779,-0.03885201592247728
+722,chin filler,chin height,Stage 2,0.011477717383293229,-0.03885201592247728
+722,chin filler,chin height,v4 selected + mask,0.007076649729561568,-0.03885201592247728
+722,chin filler,chin height,v4 anatomy + mask,0.01627416239814028,-0.03885201592247728
+722,chin filler,chin height,Stage 2 + mask,0.01627416239814028,-0.03885201592247728
+724,chin filler,chin height,v4 selected layers,0.011230242423518166,-0.004098327516808609
+724,chin filler,chin height,v4 anatomy layers,0.0180902678855262,-0.004098327516808609
+724,chin filler,chin height,Stage 2,0.02296665254704222,-0.004098327516808609
+724,chin filler,chin height,v4 selected + mask,0.011254365102926434,-0.004098327516808609
+724,chin filler,chin height,v4 anatomy + mask,0.007474144646324399,-0.004098327516808609
+724,chin filler,chin height,Stage 2 + mask,0.007497502410018619,-0.004098327516808609
+726,chin filler,chin height,v4 selected layers,0.0,0.03445763872083296
+726,chin filler,chin height,v4 anatomy layers,0.0,0.03445763872083296
+726,chin filler,chin height,Stage 2,0.02297121581157424,0.03445763872083296
+726,chin filler,chin height,v4 selected + mask,-0.0033978744073391853,0.03445763872083296
+726,chin filler,chin height,v4 anatomy + mask,0.0,0.03445763872083296
+726,chin filler,chin height,Stage 2 + mask,0.011485316141531421,0.03445763872083296
+738,chin filler,chin height,v4 selected layers,0.0,0.033159041695791314
+738,chin filler,chin height,v4 anatomy layers,0.0,0.033159041695791314
+738,chin filler,chin height,Stage 2,-0.01065712211331793,0.033159041695791314
+738,chin filler,chin height,v4 selected + mask,-0.01065712211331793,0.033159041695791314
+738,chin filler,chin height,v4 anatomy + mask,0.0,0.033159041695791314
+738,chin filler,chin height,Stage 2 + mask,-0.01065712211331793,0.033159041695791314
+742,chin filler,chin height,v4 selected layers,0.011235245872283084,0.0033344992907973214
+742,chin filler,chin height,v4 anatomy layers,0.01552125508609109,0.0033344992907973214
+742,chin filler,chin height,Stage 2,-0.011213970355382075,0.0033344992907973214
+742,chin filler,chin height,v4 selected + mask,0.0,0.0033344992907973214
+742,chin filler,chin height,v4 anatomy + mask,0.003957362552869992,0.0033344992907973214
+742,chin filler,chin height,Stage 2 + mask,0.0,0.0033344992907973214
+747,chin filler,chin height,v4 selected layers,0.0027435307646842544,0.007270537252409004
+747,chin filler,chin height,v4 anatomy layers,0.011330667543596795,0.007270537252409004
+747,chin filler,chin height,Stage 2,0.010700474491069312,0.007270537252409004
+747,chin filler,chin height,v4 selected + mask,0.0,0.007270537252409004
+747,chin filler,chin height,v4 anatomy + mask,0.011330667543596795,0.007270537252409004
+747,chin filler,chin height,Stage 2 + mask,0.010700474491069312,0.007270537252409004
+748,chin filler,chin height,v4 selected layers,-0.01166396361839156,-0.011247808744498211
+748,chin filler,chin height,v4 anatomy layers,0.010772181847592599,-0.011247808744498211
+748,chin filler,chin height,Stage 2,0.022004003906043623,-0.011247808744498211
+748,chin filler,chin height,v4 selected + mask,0.010772181847592599,-0.011247808744498211
+748,chin filler,chin height,v4 anatomy + mask,0.010800558066874633,-0.011247808744498211
+748,chin filler,chin height,Stage 2 + mask,0.021867009083457012,-0.011247808744498211
+790,face lift,lower-face width,v4 selected layers,0.0,0.006090059123836866
+790,face lift,lower-face width,v4 anatomy layers,-0.01110999409029323,0.006090059123836866
+790,face lift,lower-face width,Stage 2,-0.022071194967277386,0.006090059123836866
+790,face lift,lower-face width,v4 selected + mask,-0.010962525003844537,0.006090059123836866
+790,face lift,lower-face width,v4 anatomy + mask,2.9453063230766574e-05,0.006090059123836866
+790,face lift,lower-face width,Stage 2 + mask,-0.010639258112452143,0.006090059123836866
+797,face lift,lower-face width,v4 selected layers,-0.038912099558528146,-0.090075634107456
+797,face lift,lower-face width,v4 anatomy layers,-0.015728656630274562,-0.090075634107456
+797,face lift,lower-face width,Stage 2,-0.015639814590822754,-0.090075634107456
+797,face lift,lower-face width,v4 selected + mask,-0.023404011914357925,-0.090075634107456
+797,face lift,lower-face width,v4 anatomy + mask,-0.027369065907200563,-0.090075634107456
+797,face lift,lower-face width,Stage 2 + mask,-0.004293326734223335,-0.090075634107456
+800,jaw reshaping,lower-face width,v4 selected layers,0.0,0.014074786629688862
+800,jaw reshaping,lower-face width,v4 anatomy layers,0.028013814361776523,0.014074786629688862
+800,jaw reshaping,lower-face width,Stage 2,-0.00022905716228160955,0.014074786629688862
+800,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.014074786629688862
+800,jaw reshaping,lower-face width,v4 anatomy + mask,0.028013814361776523,0.014074786629688862
+800,jaw reshaping,lower-face width,Stage 2 + mask,0.02769210393774446,0.014074786629688862
+807,jaw reshaping,lower-face width,v4 selected layers,0.0,0.06042425758352832
+807,jaw reshaping,lower-face width,v4 anatomy layers,0.022726366807089837,0.06042425758352832
+807,jaw reshaping,lower-face width,Stage 2,0.008248098472072751,0.06042425758352832
+807,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.06042425758352832
+807,jaw reshaping,lower-face width,v4 anatomy + mask,0.011363179359500153,0.06042425758352832
+807,jaw reshaping,lower-face width,Stage 2 + mask,0.008297814114018642,0.06042425758352832
+828,jaw reshaping,lower-face width,v4 selected layers,0.0,0.021818463095085505
+828,jaw reshaping,lower-face width,v4 anatomy layers,0.03822824480195153,0.021818463095085505
+828,jaw reshaping,lower-face width,Stage 2,0.045413477180558326,0.021818463095085505
+828,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.021818463095085505
+828,jaw reshaping,lower-face width,v4 anatomy + mask,0.010930841471416874,0.021818463095085505
+828,jaw reshaping,lower-face width,Stage 2 + mask,0.05635843092863091,0.021818463095085505
+830,jaw reshaping,lower-face width,v4 selected layers,0.0,0.02684047083984331
+830,jaw reshaping,lower-face width,v4 anatomy layers,0.03310569291044696,0.02684047083984331
+830,jaw reshaping,lower-face width,Stage 2,0.017892835773832383,0.02684047083984331
+830,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.02684047083984331
+830,jaw reshaping,lower-face width,v4 anatomy + mask,0.017948853036011236,0.02684047083984331
+830,jaw reshaping,lower-face width,Stage 2 + mask,0.07197243097341022,0.02684047083984331
+844,jaw reshaping,lower-face width,v4 selected layers,0.0,0.011575530080124574
+844,jaw reshaping,lower-face width,v4 anatomy layers,0.023254886965394128,0.011575530080124574
+844,jaw reshaping,lower-face width,Stage 2,-0.01805421945319119,0.011575530080124574
+844,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.011575530080124574
+844,jaw reshaping,lower-face width,v4 anatomy + mask,0.023166063837683826,0.011575530080124574
+844,jaw reshaping,lower-face width,Stage 2 + mask,0.011575530080124574,0.011575530080124574
+853,jaw reshaping,lower-face width,v4 selected layers,0.0,0.011371858944522195
+853,jaw reshaping,lower-face width,v4 anatomy layers,0.014097356613594458,0.011371858944522195
+853,jaw reshaping,lower-face width,Stage 2,0.025477829749432246,0.011371858944522195
+853,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.011371858944522195
+853,jaw reshaping,lower-face width,v4 anatomy + mask,0.03656273049699976,0.011371858944522195
+853,jaw reshaping,lower-face width,Stage 2 + mask,0.022360760588015838,0.011371858944522195
+854,jaw reshaping,lower-face width,v4 selected layers,0.0,-0.01213283470544857
+854,jaw reshaping,lower-face width,v4 anatomy layers,0.011364216041779951,-0.01213283470544857
+854,jaw reshaping,lower-face width,Stage 2,0.022835948281426655,-0.01213283470544857
+854,jaw reshaping,lower-face width,v4 selected + mask,0.0,-0.01213283470544857
+854,jaw reshaping,lower-face width,v4 anatomy + mask,-0.01518412158885174,-0.01213283470544857
+854,jaw reshaping,lower-face width,Stage 2 + mask,-0.0002618207448594756,-0.01213283470544857
+970,lip filler,lip height,v4 selected layers,0.011049382488560605,0.041240189634366514
+970,lip filler,lip height,v4 anatomy layers,0.020807047974410214,0.041240189634366514
+970,lip filler,lip height,Stage 2,0.03218439002268028,0.041240189634366514
+970,lip filler,lip height,v4 selected + mask,-0.0018638101392906559,0.041240189634366514
+970,lip filler,lip height,v4 anatomy + mask,0.022935849234381772,0.041240189634366514
+970,lip filler,lip height,Stage 2 + mask,0.020487572876277588,0.041240189634366514
+974,face slimming,lower-face width,v4 selected layers,-0.020061232239500182,-0.07514285699256273
+974,face slimming,lower-face width,v4 anatomy layers,-0.03155497843466293,-0.07514285699256273
+974,face slimming,lower-face width,Stage 2,-0.0430487149794585,-0.07514285699256273
+974,face slimming,lower-face width,v4 selected + mask,-0.031609195402298784,-0.07514285699256273
+974,face slimming,lower-face width,v4 anatomy + mask,-0.03155497843466293,-0.07514285699256273
+974,face slimming,lower-face width,Stage 2 + mask,-0.056764070491055696,-0.07514285699256273
+979,face slimming,lower-face width,v4 selected layers,-0.058126415591388314,-0.11625195624658824
+979,face slimming,lower-face width,v4 anatomy layers,-0.058284950864411655,-0.11625195624658824
+979,face slimming,lower-face width,Stage 2,-0.046501198685735545,-0.11625195624658824
+979,face slimming,lower-face width,v4 selected + mask,-0.046501198685735545,-0.11625195624658824
+979,face slimming,lower-face width,v4 anatomy + mask,-0.058284950864411655,-0.11625195624658824
+979,face slimming,lower-face width,Stage 2 + mask,-0.03503165264248698,-0.11625195624658824
+983,face slimming,lower-face width,v4 selected layers,-0.057191751185837525,-0.10272671778685383
+983,face slimming,lower-face width,v4 anatomy layers,-0.04568285909734926,-0.10272671778685383
+983,face slimming,lower-face width,Stage 2,-0.04582853344172766,-0.10272671778685383
+983,face slimming,lower-face width,v4 selected + mask,-0.04544010398085341,-0.10272671778685383
+983,face slimming,lower-face width,v4 anatomy + mask,-0.045768706909863344,-0.10272671778685383
+983,face slimming,lower-face width,Stage 2 + mask,-0.04568285909734926,-0.10272671778685383
+984,face slimming,lower-face width,v4 selected layers,-0.02918859645461347,-0.08408587399416789
+984,face slimming,lower-face width,v4 anatomy layers,-0.04017760744362442,-0.08408587399416789
+984,face slimming,lower-face width,Stage 2,-0.007030438857282162,-0.08408587399416789
+984,face slimming,lower-face width,v4 selected + mask,-0.04352208904897559,-0.08408587399416789
+984,face slimming,lower-face width,v4 anatomy + mask,-0.04352208904897559,-0.08408587399416789
+984,face slimming,lower-face width,Stage 2 + mask,-0.021738411963978965,-0.08408587399416789
+992,face slimming,lower-face width,v4 selected layers,-0.004142323785675028,0.015123712886837337
+992,face slimming,lower-face width,v4 anatomy layers,-0.019691065600222935,0.015123712886837337
+992,face slimming,lower-face width,Stage 2,-0.019940398753663047,0.015123712886837337
+992,face slimming,lower-face width,v4 selected + mask,-0.03487820876792114,0.015123712886837337
+992,face slimming,lower-face width,v4 anatomy + mask,-0.03145384489518843,0.015123712886837337
+992,face slimming,lower-face width,Stage 2 + mask,-0.0466627575497538,0.015123712886837337
+993,face slimming,lower-face width,v4 selected layers,-0.033693525526349966,-0.04265569871139374
+993,face slimming,lower-face width,v4 anatomy layers,-0.031294876528703774,-0.04265569871139374
+993,face slimming,lower-face width,Stage 2,-0.03339286342760772,-0.04265569871139374
+993,face slimming,lower-face width,v4 selected + mask,-0.055885743207104044,-0.04265569871139374
+993,face slimming,lower-face width,v4 anatomy + mask,-0.04492462666637431,-0.04265569871139374
+993,face slimming,lower-face width,Stage 2 + mask,-0.033693525526349966,-0.04265569871139374
+1000,face slimming,lower-face width,v4 selected layers,0.019219769235700124,0.004087265299666187
+1000,face slimming,lower-face width,v4 anatomy layers,0.019265817458393286,0.004087265299666187
+1000,face slimming,lower-face width,Stage 2,0.0040343445130974764,0.004087265299666187
+1000,face slimming,lower-face width,v4 selected + mask,-0.007076390275475575,0.004087265299666187
+1000,face slimming,lower-face width,v4 anatomy + mask,0.003950673180602049,0.004087265299666187
+1000,face slimming,lower-face width,Stage 2 + mask,4.466734134167538e-05,0.004087265299666187
+1009,face slimming,lower-face width,v4 selected layers,-0.02004508640774927,-0.08891883151766189
+1009,face slimming,lower-face width,v4 anatomy layers,-0.020099352506748547,-0.08891883151766189
+1009,face slimming,lower-face width,Stage 2,-0.01598802267726951,-0.08891883151766189
+1009,face slimming,lower-face width,v4 selected + mask,-0.05951423131151934,-0.08891883151766189
+1009,face slimming,lower-face width,v4 anatomy + mask,-0.05982459061807188,-0.08891883151766189
+1009,face slimming,lower-face width,Stage 2 + mask,-0.047866564612946805,-0.08891883151766189
+1024,face slimming,lower-face width,v4 selected layers,-0.03488372093023262,-0.09297225720297586
+1024,face slimming,lower-face width,v4 anatomy layers,-0.023255813953488413,-0.09297225720297586
+1024,face slimming,lower-face width,Stage 2,-0.023255813953488413,-0.09297225720297586
+1024,face slimming,lower-face width,v4 selected + mask,-0.05074026488120564,-0.09297225720297586
+1024,face slimming,lower-face width,v4 anatomy + mask,-0.05078855920876779,-0.09297225720297586
+1024,face slimming,lower-face width,Stage 2 + mask,-0.03924641444634003,-0.09297225720297586
+1031,face slimming,lower-face width,v4 selected layers,-0.0600311765801389,-0.022638431019237792
+1031,face slimming,lower-face width,v4 anatomy layers,-0.0340016558582088,-0.022638431019237792
+1031,face slimming,lower-face width,Stage 2,-0.022493990980647194,-0.022638431019237792
+1031,face slimming,lower-face width,v4 selected + mask,-0.048940914467277885,-0.022638431019237792
+1031,face slimming,lower-face width,v4 anatomy + mask,-0.049023892013836834,-0.022638431019237792
+1031,face slimming,lower-face width,Stage 2 + mask,-0.03778905301666424,-0.022638431019237792
+1032,face slimming,lower-face width,v4 selected layers,-0.04509412542074975,-0.00647366824242912
+1032,face slimming,lower-face width,v4 anatomy layers,-0.0453672077145828,-0.00647366824242912
+1032,face slimming,lower-face width,Stage 2,-0.056969761309147327,-0.00647366824242912
+1032,face slimming,lower-face width,v4 selected + mask,-0.05864851887285227,-0.00647366824242912
+1032,face slimming,lower-face width,v4 anatomy + mask,-0.0453672077145828,-0.00647366824242912
+1032,face slimming,lower-face width,Stage 2 + mask,-0.054933764674135466,-0.00647366824242912
+1033,face slimming,lower-face width,v4 selected layers,-0.033621344733141934,-0.022423679032804955
+1033,face slimming,lower-face width,v4 anatomy layers,-0.033621344733141934,-0.022423679032804955
+1033,face slimming,lower-face width,Stage 2,-0.03357413567136747,-0.022423679032804955
+1033,face slimming,lower-face width,v4 selected + mask,-0.033658531534786595,-0.022423679032804955
+1033,face slimming,lower-face width,v4 anatomy + mask,-0.03357413567136747,-0.022423679032804955
+1033,face slimming,lower-face width,Stage 2 + mask,-0.04480969066505791,-0.022423679032804955
+1034,face slimming,lower-face width,v4 selected layers,-0.030231747407563292,-0.019069221602574515
+1034,face slimming,lower-face width,v4 anatomy layers,-0.019019382050937006,-0.019069221602574515
+1034,face slimming,lower-face width,Stage 2,-0.04174576482137793,-0.019069221602574515
+1034,face slimming,lower-face width,v4 selected + mask,-0.0188698748990086,-0.019069221602574515
+1034,face slimming,lower-face width,v4 anatomy + mask,-0.04489127098510681,-0.019069221602574515
+1034,face slimming,lower-face width,Stage 2 + mask,-0.041593588426170225,-0.019069221602574515
+1038,face slimming,lower-face width,v4 selected layers,-0.05602143551693217,-0.04238730141747804
+1038,face slimming,lower-face width,v4 anatomy layers,-0.04494199587290737,-0.04238730141747804
+1038,face slimming,lower-face width,Stage 2,-0.056177473727284655,-0.04238730141747804
+1038,face slimming,lower-face width,v4 selected + mask,-0.056177473727284655,-0.04238730141747804
+1038,face slimming,lower-face width,v4 anatomy + mask,-0.04478738890322487,-0.04238730141747804
+1038,face slimming,lower-face width,Stage 2 + mask,-0.06746544597902449,-0.04238730141747804
+1041,face slimming,lower-face width,v4 selected layers,-0.022778459239878313,0.011281008985791319
+1041,face slimming,lower-face width,v4 anatomy layers,-0.022726333564373258,0.011281008985791319
+1041,face slimming,lower-face width,Stage 2,-0.022778459239878313,0.011281008985791319
+1041,face slimming,lower-face width,v4 selected + mask,-0.022806303123791283,0.011281008985791319
+1041,face slimming,lower-face width,v4 anatomy + mask,-0.022778459239878313,0.011281008985791319
+1041,face slimming,lower-face width,Stage 2 + mask,-0.022778459239878313,0.011281008985791319
+1041,lip filler,lip height,v4 selected layers,0.0,0.04506223845711688
+1041,lip filler,lip height,v4 anatomy layers,0.022682840767653367,0.04506223845711688
+1041,lip filler,lip height,Stage 2,0.034027954533489085,0.04506223845711688
+1041,lip filler,lip height,v4 selected + mask,-1.1028949518626652e-05,0.04506223845711688
+1041,lip filler,lip height,v4 anatomy + mask,0.022348904791216956,0.04506223845711688
+1041,lip filler,lip height,Stage 2 + mask,0.03371254115485334,0.04506223845711688
+1043,face slimming,lower-face width,v4 selected layers,-0.05745822093578545,-0.03974175530524282
+1043,face slimming,lower-face width,v4 anatomy layers,-0.04588311567946324,-0.03974175530524282
+1043,face slimming,lower-face width,Stage 2,-0.011644263206183059,-0.03974175530524282
+1043,face slimming,lower-face width,v4 selected + mask,-0.04596664398532657,-0.03974175530524282
+1043,face slimming,lower-face width,v4 anatomy + mask,-0.03447503250820971,-0.03974175530524282
+1043,face slimming,lower-face width,Stage 2 + mask,-0.011558467675639728,-0.03974175530524282
+1045,face slimming,lower-face width,v4 selected layers,-0.056811910995853365,-0.009012125485338585
+1045,face slimming,lower-face width,v4 anatomy layers,-0.04567616506418393,-0.009012125485338585
+1045,face slimming,lower-face width,Stage 2,-0.03431599262966212,-0.009012125485338585
+1045,face slimming,lower-face width,v4 selected + mask,-0.04567616506418393,-0.009012125485338585
+1045,face slimming,lower-face width,v4 anatomy + mask,-0.04544954901001086,-0.009012125485338585
+1045,face slimming,lower-face width,Stage 2 + mask,-0.02256248535995997,-0.009012125485338585
+1045,lip filler,lip height,v4 selected layers,0.011362902728827284,0.09390681303620005
+1045,lip filler,lip height,v4 anatomy layers,0.034049107247238364,0.09390681303620005
+1045,lip filler,lip height,Stage 2,0.05705435287801203,0.09390681303620005
+1045,lip filler,lip height,v4 selected + mask,0.01132770189394422,0.09390681303620005
+1045,lip filler,lip height,v4 anatomy + mask,0.0340887081864818,0.09390681303620005
+1045,lip filler,lip height,Stage 2 + mask,0.0457504278774864,0.09390681303620005
+1050,forehead botox,brow height,v4 selected layers,0.0009840347177746123,0.0321991551930135
+1050,forehead botox,brow height,v4 anatomy layers,-0.0032977558808470198,0.0321991551930135
+1050,forehead botox,brow height,Stage 2,0.00704243047013528,0.0321991551930135
+1050,forehead botox,brow height,v4 selected + mask,0.0009840347177746123,0.0321991551930135
+1050,forehead botox,brow height,v4 anatomy + mask,0.0014557045982001027,0.0321991551930135
+1050,forehead botox,brow height,Stage 2 + mask,0.005802749346426661,0.0321991551930135
+1050,blepharoplasty,eye opening,v4 selected layers,0.0026835649484732438,-0.0047353753832858475
+1050,blepharoplasty,eye opening,v4 anatomy layers,0.009631491680225507,-0.0047353753832858475
+1050,blepharoplasty,eye opening,Stage 2,0.005517504508695925,-0.0047353753832858475
+1050,blepharoplasty,eye opening,v4 selected + mask,0.005524474039382332,-0.0047353753832858475
+1050,blepharoplasty,eye opening,v4 anatomy + mask,-0.0001573441424358446,-0.0047353753832858475
+1050,blepharoplasty,eye opening,Stage 2 + mask,-0.0001573441424358446,-0.0047353753832858475
+1056,forehead botox,brow height,v4 selected layers,-0.01108843482813665,-0.029211818352719854
+1056,forehead botox,brow height,v4 anatomy layers,-0.01162217047033387,-0.029211818352719854
+1056,forehead botox,brow height,Stage 2,0.0034621904116406976,-0.029211818352719854
+1056,forehead botox,brow height,v4 selected + mask,-0.008696952277830183,-0.029211818352719854
+1056,forehead botox,brow height,v4 anatomy + mask,-0.005675604409135782,-0.029211818352719854
+1056,forehead botox,brow height,Stage 2 + mask,0.0035774498486159656,-0.029211818352719854
+1056,blepharoplasty,eye opening,v4 selected layers,0.0,-0.009088592491309111
+1056,blepharoplasty,eye opening,v4 anatomy layers,-0.00018098182644928074,-0.009088592491309111
+1056,blepharoplasty,eye opening,Stage 2,0.0014705700819714618,-0.009088592491309111
+1056,blepharoplasty,eye opening,v4 selected + mask,-0.0018488613066897225,-0.009088592491309111
+1056,blepharoplasty,eye opening,v4 anatomy + mask,0.005793974970461815,-0.009088592491309111
+1056,blepharoplasty,eye opening,Stage 2 + mask,0.0014640063488183391,-0.009088592491309111
+1062,blepharoplasty,eye opening,v4 selected layers,0.005880279423459485,0.044426301469283495
+1062,blepharoplasty,eye opening,v4 anatomy layers,0.0020495133595683154,0.044426301469283495
+1062,blepharoplasty,eye opening,Stage 2,0.006195049420908351,0.044426301469283495
+1062,blepharoplasty,eye opening,v4 selected + mask,0.0024115636745138183,0.044426301469283495
+1062,blepharoplasty,eye opening,v4 anatomy + mask,0.0024115636745138183,0.044426301469283495
+1062,blepharoplasty,eye opening,Stage 2 + mask,0.002609619770177332,0.044426301469283495
+1063,blepharoplasty,eye opening,v4 selected layers,-0.005687343280112042,0.008496761930733523
+1063,blepharoplasty,eye opening,v4 anatomy layers,-0.005662316306275603,0.008496761930733523
+1063,blepharoplasty,eye opening,Stage 2,-0.005656789592139416,0.008496761930733523
+1063,blepharoplasty,eye opening,v4 selected + mask,-5.891915698413852e-06,0.008496761930733523
+1063,blepharoplasty,eye opening,v4 anatomy + mask,-0.005656789592139416,0.008496761930733523
+1063,blepharoplasty,eye opening,Stage 2 + mask,-0.008679899172990474,0.008496761930733523
+1075,blepharoplasty,eye opening,v4 selected layers,-0.0030417939247411596,-0.0012590139740939477
+1075,blepharoplasty,eye opening,v4 anatomy layers,-0.003000673081202332,-0.0012590139740939477
+1075,blepharoplasty,eye opening,Stage 2,0.004707484416681798,-0.0012590139740939477
+1075,blepharoplasty,eye opening,v4 selected + mask,-0.006124417616297673,-0.0012590139740939477
+1075,blepharoplasty,eye opening,v4 anatomy + mask,-0.0059760203244884486,-0.0012590139740939477
+1075,blepharoplasty,eye opening,Stage 2 + mask,-6.749971537345356e-05,-0.0012590139740939477
+1086,blepharoplasty,eye opening,v4 selected layers,0.006310129078533316,0.005910801306212868
+1086,blepharoplasty,eye opening,v4 anatomy layers,0.002839666703740154,0.005910801306212868
+1086,blepharoplasty,eye opening,Stage 2,0.0011350925872005702,0.005910801306212868
+1086,blepharoplasty,eye opening,v4 selected + mask,0.006967994534022623,0.005910801306212868
+1086,blepharoplasty,eye opening,v4 anatomy + mask,0.002647527801552238,0.005910801306212868
+1086,blepharoplasty,eye opening,Stage 2 + mask,0.007746155596296059,0.005910801306212868
+1088,forehead botox,brow height,v4 selected layers,-0.004075601008073054,0.012529603752720053
+1088,forehead botox,brow height,v4 anatomy layers,-0.011374888930764132,0.012529603752720053
+1088,forehead botox,brow height,Stage 2,0.006861631456937106,0.012529603752720053
+1088,forehead botox,brow height,v4 selected + mask,0.0015425471763621523,0.012529603752720053
+1088,forehead botox,brow height,v4 anatomy + mask,-0.005556891858136875,0.012529603752720053
+1088,forehead botox,brow height,Stage 2 + mask,0.001798544971564675,0.012529603752720053
+1088,blepharoplasty,eye opening,v4 selected layers,0.006648743518415143,0.01530283943346819
+1088,blepharoplasty,eye opening,v4 anatomy layers,0.005617622936141542,0.01530283943346819
+1088,blepharoplasty,eye opening,Stage 2,0.006819708787224793,0.01530283943346819
+1088,blepharoplasty,eye opening,v4 selected + mask,0.006819708787224793,0.01530283943346819
+1088,blepharoplasty,eye opening,v4 anatomy + mask,0.005792493213538766,0.01530283943346819
+1088,blepharoplasty,eye opening,Stage 2 + mask,0.01248163695144991,0.01530283943346819
+1092,blepharoplasty,eye opening,v4 selected layers,0.0,0.0157587927246719
+1092,blepharoplasty,eye opening,v4 anatomy layers,0.0059059045558750994,0.0157587927246719
+1092,blepharoplasty,eye opening,Stage 2,5.964458059184996e-06,0.0157587927246719
+1092,blepharoplasty,eye opening,v4 selected + mask,0.0006281134979849029,0.0157587927246719
+1092,blepharoplasty,eye opening,v4 anatomy + mask,0.0006281134979849029,0.0157587927246719
+1092,blepharoplasty,eye opening,Stage 2 + mask,5.964458059184996e-06,0.0157587927246719
+1097,blepharoplasty,eye opening,v4 selected layers,0.0017766169901353157,-0.007300958363861049
+1097,blepharoplasty,eye opening,v4 anatomy layers,0.004635587269712915,-0.007300958363861049
+1097,blepharoplasty,eye opening,Stage 2,0.003343601227082396,-0.007300958363861049
+1097,blepharoplasty,eye opening,v4 selected + mask,0.0005190763725599484,-0.007300958363861049
+1097,blepharoplasty,eye opening,v4 anatomy + mask,0.003176778521849208,-0.007300958363861049
+1097,blepharoplasty,eye opening,Stage 2 + mask,0.003176778521849208,-0.007300958363861049
+1098,blepharoplasty,eye opening,v4 selected layers,0.0010915905787367008,-0.01025247433798443
+1098,blepharoplasty,eye opening,v4 anatomy layers,6.096901129820642e-06,-0.01025247433798443
+1098,blepharoplasty,eye opening,Stage 2,0.003343763922142695,-0.01025247433798443
+1098,blepharoplasty,eye opening,v4 selected + mask,-0.0006846699309180915,-0.01025247433798443
+1098,blepharoplasty,eye opening,v4 anatomy + mask,-0.001768344809412889,-0.01025247433798443
+1098,blepharoplasty,eye opening,Stage 2 + mask,0.0028274815313538704,-0.01025247433798443
+1115,blepharoplasty,eye opening,v4 selected layers,-0.0019300902775733902,-0.0181116349551248
+1115,blepharoplasty,eye opening,v4 anatomy layers,-0.0019300902775733902,-0.0181116349551248
+1115,blepharoplasty,eye opening,Stage 2,-0.0019300902775733902,-0.0181116349551248
+1115,blepharoplasty,eye opening,v4 selected + mask,-0.0014071586672672193,-0.0181116349551248
+1115,blepharoplasty,eye opening,v4 anatomy + mask,0.005587604642021654,-0.0181116349551248
+1115,blepharoplasty,eye opening,Stage 2 + mask,0.009981135490676654,-0.0181116349551248
+1131,blepharoplasty,eye opening,v4 selected layers,0.0030677726656931636,0.004028826792034354
+1131,blepharoplasty,eye opening,v4 anatomy layers,0.005791106120121778,0.004028826792034354
+1131,blepharoplasty,eye opening,Stage 2,0.002906780240535964,0.004028826792034354
+1131,blepharoplasty,eye opening,v4 selected + mask,0.005952065908371149,0.004028826792034354
+1131,blepharoplasty,eye opening,v4 anatomy + mask,0.005813560481071928,0.004028826792034354
+1131,blepharoplasty,eye opening,Stage 2 + mask,0.00018096959257447864,0.004028826792034354
+1137,blepharoplasty,eye opening,v4 selected layers,0.0,0.002653412533321853
+1137,blepharoplasty,eye opening,v4 anatomy layers,-0.00015557623072308402,0.002653412533321853
+1137,blepharoplasty,eye opening,Stage 2,0.001543516474637685,0.002653412533321853
+1137,blepharoplasty,eye opening,v4 selected + mask,0.0027935125926502047,0.002653412533321853
+1137,blepharoplasty,eye opening,v4 anatomy + mask,0.0027935125926502047,0.002653412533321853
+1137,blepharoplasty,eye opening,Stage 2 + mask,0.0027935125926502047,0.002653412533321853
+1138,blepharoplasty,eye opening,v4 selected layers,0.0,0.006109405219156552
+1138,blepharoplasty,eye opening,v4 anatomy layers,-0.00017888975869576051,0.006109405219156552
+1138,blepharoplasty,eye opening,Stage 2,-0.003032515596085167,0.006109405219156552
+1138,blepharoplasty,eye opening,v4 selected + mask,0.0028536258373894063,0.006109405219156552
+1138,blepharoplasty,eye opening,v4 anatomy + mask,0.0,0.006109405219156552
+1138,blepharoplasty,eye opening,Stage 2 + mask,0.0019148112127375383,0.006109405219156552
+1147,blepharoplasty,eye opening,v4 selected layers,-0.006071432875089849,-0.0019275681085491742
+1147,blepharoplasty,eye opening,v4 anatomy layers,-0.00042792690939413847,-0.0019275681085491742
+1147,blepharoplasty,eye opening,Stage 2,-0.0018029520865472104,-0.0019275681085491742
+1147,blepharoplasty,eye opening,v4 selected + mask,-0.005605071172943621,-0.0019275681085491742
+1147,blepharoplasty,eye opening,v4 anatomy + mask,-0.006071432875089849,-0.0019275681085491742
+1147,blepharoplasty,eye opening,Stage 2 + mask,-0.004434123696399991,-0.0019275681085491742
+1158,forehead botox,brow height,v4 selected layers,-0.008268545986805598,-0.07532363935083433
+1158,forehead botox,brow height,v4 anatomy layers,-0.013738317866791805,-0.07532363935083433
+1158,forehead botox,brow height,Stage 2,-0.022240915914802872,-0.07532363935083433
+1158,forehead botox,brow height,v4 selected + mask,-0.016180401424016666,-0.07532363935083433
+1158,forehead botox,brow height,v4 anatomy + mask,-0.01933386762799652,-0.07532363935083433
+1158,forehead botox,brow height,Stage 2 + mask,-0.025327455556011347,-0.07532363935083433
+1160,forehead botox,brow height,v4 selected layers,-0.010823662582768845,-0.08615015109381735
+1160,forehead botox,brow height,v4 anatomy layers,-0.00286378988492636,-0.08615015109381735
+1160,forehead botox,brow height,Stage 2,-0.03396309601736225,-0.08615015109381735
+1160,forehead botox,brow height,v4 selected + mask,-0.005229848399366938,-0.08615015109381735
+1160,forehead botox,brow height,v4 anatomy + mask,-0.016575325737985924,-0.08615015109381735
+1160,forehead botox,brow height,Stage 2 + mask,-0.028358947575258003,-0.08615015109381735
+1161,forehead botox,brow height,v4 selected layers,8.229217464073013e-06,-0.07366586893316113
+1161,forehead botox,brow height,v4 anatomy layers,-0.0058029734062226,-0.07366586893316113
+1161,forehead botox,brow height,Stage 2,-0.0043488486832930495,-0.07366586893316113
+1161,forehead botox,brow height,v4 selected + mask,-0.0058029734062226,-0.07366586893316113
+1161,forehead botox,brow height,v4 anatomy + mask,8.229217464073013e-06,-0.07366586893316113
+1161,forehead botox,brow height,Stage 2 + mask,-0.005555977878217322,-0.07366586893316113
+1174,forehead botox,brow height,v4 selected layers,-0.002997818906885108,-0.017460811750702715
+1174,forehead botox,brow height,v4 anatomy layers,-0.006656485036007076,-0.017460811750702715
+1174,forehead botox,brow height,Stage 2,-0.002670691642789713,-0.017460811750702715
+1174,forehead botox,brow height,v4 selected + mask,-0.0047526131683985895,-0.017460811750702715
+1174,forehead botox,brow height,v4 anatomy + mask,-0.0029859532948239564,-0.017460811750702715
+1174,forehead botox,brow height,Stage 2 + mask,0.00887689723163701,-0.017460811750702715
+1176,forehead botox,brow height,v4 selected layers,-0.00030802698700660436,0.0047281265313240395
+1176,forehead botox,brow height,v4 anatomy layers,-0.00618897181848771,0.0047281265313240395
+1176,forehead botox,brow height,Stage 2,-0.024561877046641256,0.0047281265313240395
+1176,forehead botox,brow height,v4 selected + mask,-0.0003271718213274655,0.0047281265313240395
+1176,forehead botox,brow height,v4 anatomy + mask,0.002550552242958859,0.0047281265313240395
+1176,forehead botox,brow height,Stage 2 + mask,-0.028244188431923112,0.0047281265313240395
+1177,forehead botox,brow height,v4 selected layers,0.10479176260245035,-0.015125297824784417
+1177,forehead botox,brow height,v4 anatomy layers,0.11092323615279134,-0.015125297824784417
+1177,forehead botox,brow height,Stage 2,0.0888517429732594,-0.015125297824784417
+1177,forehead botox,brow height,v4 selected + mask,0.1119782945385446,-0.015125297824784417
+1177,forehead botox,brow height,v4 anatomy + mask,0.10003268894825998,-0.015125297824784417
+1177,forehead botox,brow height,Stage 2 + mask,0.08695116659975868,-0.015125297824784417
+1188,forehead botox,brow height,v4 selected layers,-0.011756124783061789,0.01727936627886678
+1188,forehead botox,brow height,v4 anatomy layers,-0.01780175053200264,0.01727936627886678
+1188,forehead botox,brow height,Stage 2,-0.011746536614788528,0.01727936627886678
+1188,forehead botox,brow height,v4 selected + mask,-0.00946841719866931,0.01727936627886678
+1188,forehead botox,brow height,v4 anatomy + mask,-0.021198260258631224,0.01727936627886678
+1188,forehead botox,brow height,Stage 2 + mask,-0.015260231229690974,0.01727936627886678
+1189,forehead botox,brow height,v4 selected layers,0.0,-0.10251419774254841
+1189,forehead botox,brow height,v4 anatomy layers,-0.012629695119241391,-0.10251419774254841
+1189,forehead botox,brow height,Stage 2,-0.026023244339368534,-0.10251419774254841
+1189,forehead botox,brow height,v4 selected + mask,-0.0001317993603077161,-0.10251419774254841
+1189,forehead botox,brow height,v4 anatomy + mask,-0.012629695119241391,-0.10251419774254841
+1189,forehead botox,brow height,Stage 2 + mask,-0.025400578621130987,-0.10251419774254841
+1197,forehead botox,brow height,v4 selected layers,0.00013539829209338605,0.04072222516835311
+1197,forehead botox,brow height,v4 anatomy layers,-0.006172839506172839,0.04072222516835311
+1197,forehead botox,brow height,Stage 2,-0.006028865318647492,0.04072222516835311
+1197,forehead botox,brow height,v4 selected + mask,0.009316402567569826,0.04072222516835311
+1197,forehead botox,brow height,v4 anatomy + mask,-0.00603697084874133,0.04072222516835311
+1197,forehead botox,brow height,Stage 2 + mask,0.0032230310592548106,0.04072222516835311
+1198,forehead botox,brow height,v4 selected layers,-0.00575418822397078,0.0558431152463581
+1198,forehead botox,brow height,v4 anatomy layers,-0.011855771108187751,0.0558431152463581
+1198,forehead botox,brow height,Stage 2,-0.008680768605932504,0.0558431152463581
+1198,forehead botox,brow height,v4 selected + mask,-0.00575418822397078,0.0558431152463581
+1198,forehead botox,brow height,v4 anatomy + mask,-0.006507714016164873,0.0558431152463581
+1198,forehead botox,brow height,Stage 2 + mask,-0.0005553330637839415,0.0558431152463581
+1211,forehead botox,brow height,v4 selected layers,0.0,-0.06917014631179907
+1211,forehead botox,brow height,v4 anatomy layers,-0.011617443796163252,-0.06917014631179907
+1211,forehead botox,brow height,Stage 2,-0.026560119561601647,-0.06917014631179907
+1211,forehead botox,brow height,v4 selected + mask,-0.00011622473830719127,-0.06917014631179907
+1211,forehead botox,brow height,v4 anatomy + mask,-0.011859570438758238,-0.06917014631179907
+1211,forehead botox,brow height,Stage 2 + mask,-0.011617443796163252,-0.06917014631179907
+1217,forehead botox,brow height,v4 selected layers,-0.0013563379982887147,0.024962018782000384
+1217,forehead botox,brow height,v4 anatomy layers,-0.005720092474025329,0.024962018782000384
+1217,forehead botox,brow height,Stage 2,-0.0018671310372264383,0.024962018782000384
+1217,forehead botox,brow height,v4 selected + mask,-0.0008455449593510189,0.024962018782000384
+1217,forehead botox,brow height,v4 anatomy + mask,-0.012034181001596811,0.024962018782000384
+1217,forehead botox,brow height,Stage 2 + mask,0.012696316979303152,0.024962018782000384
+1218,forehead botox,brow height,v4 selected layers,0.005168276130743582,0.026669442192638726
+1218,forehead botox,brow height,v4 anatomy layers,-0.00044196976576768576,0.026669442192638726
+1218,forehead botox,brow height,Stage 2,-0.015127401503417987,0.026669442192638726
+1218,forehead botox,brow height,v4 selected + mask,-0.00044196976576768576,0.026669442192638726
+1218,forehead botox,brow height,v4 anatomy + mask,-0.006199945609502433,0.026669442192638726
+1218,forehead botox,brow height,Stage 2 + mask,-0.01496970499562239,0.026669442192638726
+1220,forehead botox,brow height,v4 selected layers,-0.011071751048446266,0.07082620863298555
+1220,forehead botox,brow height,v4 anatomy layers,-0.01123321806627195,0.07082620863298555
+1220,forehead botox,brow height,Stage 2,-0.01382191876132699,0.07082620863298555
+1220,forehead botox,brow height,v4 selected + mask,-0.005486471240867402,0.07082620863298555
+1220,forehead botox,brow height,v4 anatomy + mask,-0.016811668710755345,0.07082620863298555
+1220,forehead botox,brow height,Stage 2 + mask,-0.016811668710755345,0.07082620863298555
+1223,forehead botox,brow height,v4 selected layers,0.03434100218812325,-0.04638854388162578
+1223,forehead botox,brow height,v4 anatomy layers,0.019037607373902476,-0.04638854388162578
+1223,forehead botox,brow height,Stage 2,0.028605244314024003,-0.04638854388162578
+1223,forehead botox,brow height,v4 selected + mask,0.01924659372135301,-0.04638854388162578
+1223,forehead botox,brow height,v4 anatomy + mask,0.030630919196280693,-0.04638854388162578
+1223,forehead botox,brow height,Stage 2 + mask,0.017002929236052344,-0.04638854388162578
+1228,forehead botox,brow height,v4 selected layers,0.010762097922567215,-0.07015272215919666
+1228,forehead botox,brow height,v4 anatomy layers,0.010658310409521865,-0.07015272215919666
+1228,forehead botox,brow height,Stage 2,0.004829759348077334,-0.07015272215919666
+1228,forehead botox,brow height,v4 selected + mask,-0.006346057866754018,-0.07015272215919666
+1228,forehead botox,brow height,v4 anatomy + mask,0.004951721150183441,-0.07015272215919666
+1228,forehead botox,brow height,Stage 2 + mask,-0.0008583909430212588,-0.07015272215919666
+1230,forehead botox,brow height,v4 selected layers,-0.008826410660753237,-0.07791405704416263
+1230,forehead botox,brow height,v4 anatomy layers,-0.020673697034041316,-0.07791405704416263
+1230,forehead botox,brow height,Stage 2,-0.026460698012521933,-0.07791405704416263
+1230,forehead botox,brow height,v4 selected + mask,-0.00935014203433121,-0.07791405704416263
+1230,forehead botox,brow height,v4 anatomy + mask,-0.01232915128029588,-0.07791405704416263
+1230,forehead botox,brow height,Stage 2 + mask,-0.020673697034041316,-0.07791405704416263
+1231,forehead botox,brow height,v4 selected layers,0.0025214897326299723,-0.0009705132236514369
+1231,forehead botox,brow height,v4 anatomy layers,0.0025214897326299723,-0.0009705132236514369
+1231,forehead botox,brow height,Stage 2,-0.008824596770290793,-0.0009705132236514369
+1231,forehead botox,brow height,v4 selected + mask,0.007896183097627713,-0.0009705132236514369
+1231,forehead botox,brow height,v4 anatomy + mask,0.0005979323675409931,-0.0009705132236514369
+1231,forehead botox,brow height,Stage 2 + mask,-0.01466412164142683,-0.0009705132236514369
+1245,forehead botox,brow height,v4 selected layers,-0.011229397227542598,0.0019407899083070668
+1245,forehead botox,brow height,v4 anatomy layers,-0.012227545507755455,0.0019407899083070668
+1245,forehead botox,brow height,Stage 2,-0.0065616383828515645,0.0019407899083070668
+1245,forehead botox,brow height,v4 selected + mask,-0.012227545507755455,0.0019407899083070668
+1245,forehead botox,brow height,v4 anatomy + mask,-0.012227545507755455,0.0019407899083070668
+1245,forehead botox,brow height,Stage 2 + mask,-0.012227545507755455,0.0019407899083070668
+1366,chin filler,chin height,v4 selected layers,0.007989376653744829,0.022968590397165256
+1366,chin filler,chin height,v4 anatomy layers,-0.0031369015919604504,0.022968590397165256
+1366,chin filler,chin height,Stage 2,0.00821654387774945,0.022968590397165256
+1366,chin filler,chin height,v4 selected + mask,0.007989376653744829,0.022968590397165256
+1366,chin filler,chin height,v4 anatomy + mask,0.007989376653744829,0.022968590397165256
+1366,chin filler,chin height,Stage 2 + mask,0.011483927701842256,0.022968590397165256
+1375,chin filler,chin height,v4 selected layers,-0.011724046050501258,0.011244719905017853
+1375,chin filler,chin height,v4 anatomy layers,-0.003268024034272954,0.011244719905017853
+1375,chin filler,chin height,Stage 2,-0.000248773745791242,0.011244719905017853
+1375,chin filler,chin height,v4 selected + mask,0.0,0.011244719905017853
+1375,chin filler,chin height,v4 anatomy + mask,-0.003286379571332154,0.011244719905017853
+1375,chin filler,chin height,Stage 2 + mask,-0.0034952059251093792,0.011244719905017853
+1381,chin filler,chin height,v4 selected layers,-0.0034839122413228285,0.030086776847405905
+1381,chin filler,chin height,v4 anatomy layers,0.0,0.030086776847405905
+1381,chin filler,chin height,Stage 2,0.01616371486412249,0.030086776847405905
+1381,chin filler,chin height,v4 selected + mask,0.0007196392885370773,0.030086776847405905
+1381,chin filler,chin height,v4 anatomy + mask,0.0,0.030086776847405905
+1381,chin filler,chin height,Stage 2 + mask,0.008168023414155345,0.030086776847405905
+1388,chin filler,chin height,v4 selected layers,-0.0001909431875583567,0.00814081184642923
+1388,chin filler,chin height,v4 anatomy layers,-0.0001909431875583567,0.00814081184642923
+1388,chin filler,chin height,Stage 2,-0.0001909431875583567,0.00814081184642923
+1388,chin filler,chin height,v4 selected + mask,-0.01127942264931503,0.00814081184642923
+1388,chin filler,chin height,v4 anatomy + mask,-0.0001909431875583567,0.00814081184642923
+1388,chin filler,chin height,Stage 2 + mask,-2.2642037993625408e-05,0.00814081184642923
+1390,chin filler,chin height,v4 selected layers,-0.0009315247358414047,0.030129821979492544
+1390,chin filler,chin height,v4 anatomy layers,0.010514503959397292,0.030129821979492544
+1390,chin filler,chin height,Stage 2,-0.0009543519772014508,0.030129821979492544
+1390,chin filler,chin height,v4 selected + mask,-0.0009543519772014508,0.030129821979492544
+1390,chin filler,chin height,v4 anatomy + mask,-0.0009543519772014508,0.030129821979492544
+1390,chin filler,chin height,Stage 2 + mask,0.010514503959397292,0.030129821979492544
+1394,chin filler,chin height,v4 selected layers,0.01135825967356946,0.0
+1394,chin filler,chin height,v4 anatomy layers,0.01135825967356946,0.0
+1394,chin filler,chin height,Stage 2,0.007142842406148819,0.0
+1394,chin filler,chin height,v4 selected + mask,0.01135825967356946,0.0
+1394,chin filler,chin height,v4 anatomy + mask,0.011874196846236806,0.0
+1394,chin filler,chin height,Stage 2 + mask,0.01135825967356946,0.0
+1396,chin filler,chin height,v4 selected layers,0.0007336534493735947,0.054687487605469265
+1396,chin filler,chin height,v4 anatomy layers,0.011754100801033451,0.054687487605469265
+1396,chin filler,chin height,Stage 2,0.009048045340380118,0.054687487605469265
+1396,chin filler,chin height,v4 selected + mask,-0.0032664675554370803,0.054687487605469265
+1396,chin filler,chin height,v4 anatomy + mask,-0.0032853482740480833,0.054687487605469265
+1396,chin filler,chin height,Stage 2 + mask,0.02350895388714619,0.054687487605469265
+1403,chin filler,chin height,v4 selected layers,0.0005271139401572533,0.003950777618464518
+1403,chin filler,chin height,v4 anatomy layers,0.01112880498189972,0.003950777618464518
+1403,chin filler,chin height,Stage 2,-0.011083211865052067,0.003950777618464518
+1403,chin filler,chin height,v4 selected + mask,-0.011083211865052067,0.003950777618464518
+1403,chin filler,chin height,v4 anatomy + mask,-0.010563013013957012,0.003950777618464518
+1403,chin filler,chin height,Stage 2 + mask,0.0,0.003950777618464518
+1413,chin filler,chin height,v4 selected layers,-0.012308727569958766,0.014301082106062069
+1413,chin filler,chin height,v4 anatomy layers,-0.004904399270047544,0.014301082106062069
+1413,chin filler,chin height,Stage 2,-0.0005246973292590273,0.014301082106062069
+1413,chin filler,chin height,v4 selected + mask,-0.01174024578664462,0.014301082106062069
+1413,chin filler,chin height,v4 anatomy + mask,-0.0117149567780368,0.014301082106062069
+1413,chin filler,chin height,Stage 2 + mask,-0.0005507606699059475,0.014301082106062069
+1414,chin filler,chin height,v4 selected layers,0.0,0.007672995146304262
+1414,chin filler,chin height,v4 anatomy layers,0.011227822520980979,0.007672995146304262
+1414,chin filler,chin height,Stage 2,0.01182875361178748,0.007672995146304262
+1414,chin filler,chin height,v4 selected + mask,0.011227822520980979,0.007672995146304262
+1414,chin filler,chin height,v4 anatomy + mask,0.0,0.007672995146304262
+1414,chin filler,chin height,Stage 2 + mask,0.0,0.007672995146304262
+1416,chin filler,chin height,v4 selected layers,0.00015429123042459691,-0.01783645185480265
+1416,chin filler,chin height,v4 anatomy layers,0.0,-0.01783645185480265
+1416,chin filler,chin height,Stage 2,-0.004243008673206483,-0.01783645185480265
+1416,chin filler,chin height,v4 selected + mask,0.0,-0.01783645185480265
+1416,chin filler,chin height,v4 anatomy + mask,-0.011111111111111127,-0.01783645185480265
+1416,chin filler,chin height,Stage 2 + mask,-0.0043956043956044355,-0.01783645185480265
+1421,chin filler,chin height,v4 selected layers,-0.0001915176966352239,0.007436860170805082
+1421,chin filler,chin height,v4 anatomy layers,0.01130273517692798,0.007436860170805082
+1421,chin filler,chin height,Stage 2,0.01130273517692798,0.007436860170805082
+1421,chin filler,chin height,v4 selected + mask,-0.0001915176966352239,0.007436860170805082
+1421,chin filler,chin height,v4 anatomy + mask,0.01130273517692798,0.007436860170805082
+1421,chin filler,chin height,Stage 2 + mask,0.01130273517692798,0.007436860170805082
+1424,chin filler,chin height,v4 selected layers,0.004158580309139515,-0.018565060075659834
+1424,chin filler,chin height,v4 anatomy layers,0.01050011063923506,-0.018565060075659834
+1424,chin filler,chin height,Stage 2,0.019146680042870845,-0.018565060075659834
+1424,chin filler,chin height,v4 selected + mask,-0.0004842860270649063,-0.018565060075659834
+1424,chin filler,chin height,v4 anatomy + mask,0.01050011063923506,-0.018565060075659834
+1424,chin filler,chin height,Stage 2 + mask,0.01047688050437151,-0.018565060075659834
+1433,chin filler,chin height,v4 selected layers,-0.00020757502609070055,0.019207344195780462
+1433,chin filler,chin height,v4 anatomy layers,-0.0116202241864094,0.019207344195780462
+1433,chin filler,chin height,Stage 2,0.01142033195065345,0.019207344195780462
+1433,chin filler,chin height,v4 selected + mask,-0.00020757502609070055,0.019207344195780462
+1433,chin filler,chin height,v4 anatomy + mask,0.0,0.019207344195780462
+1433,chin filler,chin height,Stage 2 + mask,0.011620753544767604,0.019207344195780462
+1578,lip filler,lip height,v4 selected layers,0.011127339111374451,0.05526065516868359
+1578,lip filler,lip height,v4 anatomy layers,0.011127339111374451,0.05526065516868359
+1578,lip filler,lip height,Stage 2,0.02459642995830086,0.05526065516868359
+1578,lip filler,lip height,v4 selected + mask,3.502367447721921e-05,0.05526065516868359
+1578,lip filler,lip height,v4 anatomy + mask,0.011127339111374451,0.05526065516868359
+1578,lip filler,lip height,Stage 2 + mask,0.02426056188513298,0.05526065516868359
+1660,rhinoplasty,nose width,v4 selected layers,-0.011763891800361748,-0.04355490213514046
+1660,rhinoplasty,nose width,v4 anatomy layers,0.011788314260098964,-0.04355490213514046
+1660,rhinoplasty,nose width,Stage 2,-0.011741097504606945,-0.04355490213514046
+1660,rhinoplasty,nose width,v4 selected + mask,-0.011741097504606945,-0.04355490213514046
+1660,rhinoplasty,nose width,v4 anatomy + mask,-0.011553889247686355,-0.04355490213514046
+1660,rhinoplasty,nose width,Stage 2 + mask,-0.011553889247686355,-0.04355490213514046
+1661,rhinoplasty,nose width,v4 selected layers,0.004266818186691113,-0.036298421807747505
+1661,rhinoplasty,nose width,v4 anatomy layers,-0.011787500178107757,-0.036298421807747505
+1661,rhinoplasty,nose width,Stage 2,-0.011554688797131785,-0.036298421807747505
+1661,rhinoplasty,nose width,v4 selected + mask,0.0,-0.036298421807747505
+1661,rhinoplasty,nose width,v4 anatomy + mask,-0.011787500178107757,-0.036298421807747505
+1661,rhinoplasty,nose width,Stage 2 + mask,0.0,-0.036298421807747505
+1669,rhinoplasty,nose width,v4 selected layers,0.0,0.017761163186154005
+1669,rhinoplasty,nose width,v4 anatomy layers,-0.0031033656045562075,0.017761163186154005
+1669,rhinoplasty,nose width,Stage 2,-0.010986357920167666,0.017761163186154005
+1669,rhinoplasty,nose width,v4 selected + mask,0.0,0.017761163186154005
+1669,rhinoplasty,nose width,v4 anatomy + mask,-0.0031033656045562075,0.017761163186154005
+1669,rhinoplasty,nose width,Stage 2 + mask,-0.013970363309163958,0.017761163186154005
+1674,rhinoplasty,nose width,v4 selected layers,0.011110425303554938,-0.015151482699483965
+1674,rhinoplasty,nose width,v4 anatomy layers,0.0,-0.015151482699483965
+1674,rhinoplasty,nose width,Stage 2,-0.0034593300999741783,-0.015151482699483965
+1674,rhinoplasty,nose width,v4 selected + mask,0.0,-0.015151482699483965
+1674,rhinoplasty,nose width,v4 anatomy + mask,-0.01109053688442524,-0.015151482699483965
+1674,rhinoplasty,nose width,Stage 2 + mask,0.00020570800009994672,-0.015151482699483965
+1677,rhinoplasty,nose width,v4 selected layers,-0.00021845071040199615,-0.008316674325867024
+1677,rhinoplasty,nose width,v4 anatomy layers,-0.00021845071040199615,-0.008316674325867024
+1677,rhinoplasty,nose width,Stage 2,-0.00021845071040199615,-0.008316674325867024
+1677,rhinoplasty,nose width,v4 selected + mask,0.003177578547696236,-0.008316674325867024
+1677,rhinoplasty,nose width,v4 anatomy + mask,0.0,-0.008316674325867024
+1677,rhinoplasty,nose width,Stage 2 + mask,-0.00021845071040199615,-0.008316674325867024
+1704,rhinoplasty,nose width,v4 selected layers,-1.9074505036520417e-05,-0.008117204184318216
+1704,rhinoplasty,nose width,v4 anatomy layers,-0.006352060315485741,-0.008117204184318216
+1704,rhinoplasty,nose width,Stage 2,-0.01138197723386375,-0.008117204184318216
+1704,rhinoplasty,nose width,v4 selected + mask,0.0,-0.008117204184318216
+1704,rhinoplasty,nose width,v4 anatomy + mask,0.0,-0.008117204184318216
+1704,rhinoplasty,nose width,Stage 2 + mask,-0.011363636363636354,-0.008117204184318216
+1706,rhinoplasty,nose width,v4 selected layers,0.00342829434616293,-0.007866500421077227
+1706,rhinoplasty,nose width,v4 anatomy layers,-0.01130192745050862,-0.007866500421077227
+1706,rhinoplasty,nose width,Stage 2,0.0,-0.007866500421077227
+1706,rhinoplasty,nose width,v4 selected + mask,0.0036219479325298454,-0.007866500421077227
+1706,rhinoplasty,nose width,v4 anatomy + mask,0.00342829434616293,-0.007866500421077227
+1706,rhinoplasty,nose width,Stage 2 + mask,0.0036219479325298454,-0.007866500421077227
+1712,rhinoplasty,nose width,v4 selected layers,-0.0032459425717852874,-0.011235955056179747
+1712,rhinoplasty,nose width,v4 anatomy layers,0.011443956991152748,-0.011235955056179747
+1712,rhinoplasty,nose width,Stage 2,-0.0032459425717852874,-0.011235955056179747
+1712,rhinoplasty,nose width,v4 selected + mask,0.0,-0.011235955056179747
+1712,rhinoplasty,nose width,v4 anatomy + mask,0.00786516853932584,-0.011235955056179747
+1712,rhinoplasty,nose width,Stage 2 + mask,-0.0032459425717852874,-0.011235955056179747
+1717,rhinoplasty,nose width,v4 selected layers,-0.011235955056179747,-0.008043922369765033
+1717,rhinoplasty,nose width,v4 anatomy layers,-0.011235955056179747,-0.008043922369765033
+1717,rhinoplasty,nose width,Stage 2,-0.008043922369765033,-0.008043922369765033
+1717,rhinoplasty,nose width,v4 selected + mask,0.0,-0.008043922369765033
+1717,rhinoplasty,nose width,v4 anatomy + mask,-1.8438781314189523e-05,-0.008043922369765033
+1717,rhinoplasty,nose width,Stage 2 + mask,-0.011235955056179747,-0.008043922369765033
+1718,rhinoplasty,nose width,v4 selected layers,0.0,-0.011235955056179747
+1718,rhinoplasty,nose width,v4 anatomy layers,0.011460584341501212,-0.011235955056179747
+1718,rhinoplasty,nose width,Stage 2,0.0,-0.011235955056179747
+1718,rhinoplasty,nose width,v4 selected + mask,0.0,-0.011235955056179747
+1718,rhinoplasty,nose width,v4 anatomy + mask,0.00023398088683851404,-0.011235955056179747
+1718,rhinoplasty,nose width,Stage 2 + mask,0.0,-0.011235955056179747
+1719,rhinoplasty,nose width,v4 selected layers,-0.014515306202490086,0.011494252873563204
+1719,rhinoplasty,nose width,v4 anatomy layers,-0.017435102673382386,0.011494252873563204
+1719,rhinoplasty,nose width,Stage 2,-0.028671057729562188,0.011494252873563204
+1719,rhinoplasty,nose width,v4 selected + mask,-0.0031524034736628015,0.011494252873563204
+1719,rhinoplasty,nose width,v4 anatomy + mask,-0.014498432601880884,0.011494252873563204
+1719,rhinoplasty,nose width,Stage 2 + mask,-0.01745141390300653,0.011494252873563204
+1720,rhinoplasty,nose width,v4 selected layers,0.00019810481147147785,-0.00748918557725442
+1720,rhinoplasty,nose width,v4 anatomy layers,0.00019810481147147785,-0.00748918557725442
+1720,rhinoplasty,nose width,Stage 2,-0.011493493650809095,-0.00748918557725442
+1720,rhinoplasty,nose width,v4 selected + mask,-0.0035912828247067763,-0.00748918557725442
+1720,rhinoplasty,nose width,v4 anatomy + mask,-0.011493493650809095,-0.00748918557725442
+1720,rhinoplasty,nose width,Stage 2 + mask,-0.0035912828247067763,-0.00748918557725442
+1725,rhinoplasty,nose width,v4 selected layers,7.627586172148648e-05,7.627586172148648e-05
+1725,rhinoplasty,nose width,v4 anatomy layers,5.7201356684966065e-05,7.627586172148648e-05
+1725,rhinoplasty,nose width,Stage 2,5.7201356684966065e-05,7.627586172148648e-05
+1725,rhinoplasty,nose width,v4 selected + mask,0.01142010408551225,7.627586172148648e-05
+1725,rhinoplasty,nose width,v4 anatomy + mask,5.7201356684966065e-05,7.627586172148648e-05
+1725,rhinoplasty,nose width,Stage 2 + mask,5.7201356684966065e-05,7.627586172148648e-05
+1727,rhinoplasty,nose width,v4 selected layers,0.0,0.008305418747627968
+1727,rhinoplasty,nose width,v4 anatomy layers,-0.02323694960308037,0.008305418747627968
+1727,rhinoplasty,nose width,Stage 2,-0.022972815352554354,0.008305418747627968
+1727,rhinoplasty,nose width,v4 selected + mask,-0.011627120962143855,0.008305418747627968
+1727,rhinoplasty,nose width,v4 anatomy + mask,-0.02325424192428771,0.008305418747627968
+1727,rhinoplasty,nose width,Stage 2 + mask,-0.011609042626336219,0.008305418747627968
+1732,rhinoplasty,nose width,v4 selected layers,0.0032654127481713258,0.003246432179318137
+1732,rhinoplasty,nose width,v4 anatomy layers,-0.011126996603083805,0.003246432179318137
+1732,rhinoplasty,nose width,Stage 2,-0.01138124359905468,0.003246432179318137
+1732,rhinoplasty,nose width,v4 selected + mask,0.0032654127481713258,0.003246432179318137
+1732,rhinoplasty,nose width,v4 anatomy + mask,-0.011126996603083805,0.003246432179318137
+1732,rhinoplasty,nose width,Stage 2 + mask,-0.011363636363636409,0.003246432179318137
+1732,lip filler,lip height,v4 selected layers,0.014106583072100332,0.02558413304507276
+1732,lip filler,lip height,v4 anatomy layers,0.022727272727272735,0.02558413304507276
+1732,lip filler,lip height,Stage 2,0.056799840947954455,0.02558413304507276
+1732,lip filler,lip height,v4 selected + mask,0.014106583072100332,0.02558413304507276
+1732,lip filler,lip height,v4 anatomy + mask,0.011363636363636381,0.02558413304507276
+1732,lip filler,lip height,Stage 2 + mask,0.045691185215098046,0.02558413304507276
+1735,rhinoplasty,nose width,v4 selected layers,-0.011126278245705279,-0.014192701167306865
+1735,rhinoplasty,nose width,v4 anatomy layers,-0.014192701167306865,-0.014192701167306865
+1735,rhinoplasty,nose width,Stage 2,-0.011126278245705279,-0.014192701167306865
+1735,rhinoplasty,nose width,v4 selected + mask,-0.014192701167306865,-0.014192701167306865
+1735,rhinoplasty,nose width,v4 anatomy + mask,-0.003020017480428683,-0.014192701167306865
+1735,rhinoplasty,nose width,Stage 2 + mask,0.00022716722400462075,-0.014192701167306865
+1741,rhinoplasty,nose width,v4 selected layers,-0.011035376941080921,-0.04679179353776103
+1741,rhinoplasty,nose width,v4 anatomy layers,-0.011035376941080921,-0.04679179353776103
+1741,rhinoplasty,nose width,Stage 2,-0.011235955056179803,-0.04679179353776103
+1741,rhinoplasty,nose width,v4 selected + mask,-0.011035376941080921,-0.04679179353776103
+1741,rhinoplasty,nose width,v4 anatomy + mask,-0.011235955056179803,-0.04679179353776103
+1741,rhinoplasty,nose width,Stage 2 + mask,-0.014731585518102386,-0.04679179353776103
+1749,rhinoplasty,nose width,v4 selected layers,-0.011111111111111127,0.0
+1749,rhinoplasty,nose width,v4 anatomy layers,-1.6459381348643554e-05,0.0
+1749,rhinoplasty,nose width,Stage 2,0.0,0.0
+1749,rhinoplasty,nose width,v4 selected + mask,0.0,0.0
+1749,rhinoplasty,nose width,v4 anatomy + mask,-0.011111111111111127,0.0
+1749,rhinoplasty,nose width,Stage 2 + mask,0.0,0.0
+1774,jaw reshaping,lower-face width,v4 selected layers,0.0,0.13395776469477227
+1774,jaw reshaping,lower-face width,v4 anatomy layers,0.012667319432236646,0.13395776469477227
+1774,jaw reshaping,lower-face width,Stage 2,0.0325582684043455,0.13395776469477227
+1774,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.13395776469477227
+1774,jaw reshaping,lower-face width,v4 anatomy + mask,0.0,0.13395776469477227
+1774,jaw reshaping,lower-face width,Stage 2 + mask,0.058698191124527455,0.13395776469477227
+1775,jaw reshaping,lower-face width,v4 selected layers,0.0,0.07794064678771373
+1775,jaw reshaping,lower-face width,v4 anatomy layers,-0.0022725076049079362,0.07794064678771373
+1775,jaw reshaping,lower-face width,Stage 2,-0.01368974483427543,0.07794064678771373
+1775,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.07794064678771373
+1775,jaw reshaping,lower-face width,v4 anatomy + mask,-0.0022725076049079362,0.07794064678771373
+1775,jaw reshaping,lower-face width,Stage 2 + mask,-5.472968113906518e-05,0.07794064678771373
+1799,jaw reshaping,lower-face width,v4 selected layers,0.0,0.07956712448819703
+1799,jaw reshaping,lower-face width,v4 anatomy layers,0.011362382485130107,0.07956712448819703
+1799,jaw reshaping,lower-face width,Stage 2,0.0113082746514237,0.07956712448819703
+1799,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.07956712448819703
+1799,jaw reshaping,lower-face width,v4 anatomy + mask,-5.462807740364006e-05,0.07956712448819703
+1799,jaw reshaping,lower-face width,Stage 2 + mask,0.025075051140654114,0.07956712448819703
+1810,jaw reshaping,lower-face width,v4 selected layers,0.0,0.05577220199191779
+1810,jaw reshaping,lower-face width,v4 anatomy layers,0.03660761194753159,0.05577220199191779
+1810,jaw reshaping,lower-face width,Stage 2,0.01125616983815192,0.05577220199191779
+1810,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.05577220199191779
+1810,jaw reshaping,lower-face width,v4 anatomy + mask,0.0111881791595696,0.05577220199191779
+1810,jaw reshaping,lower-face width,Stage 2 + mask,0.011139447153523996,0.05577220199191779
+1812,jaw reshaping,lower-face width,v4 selected layers,0.0,-0.055218875474659646
+1812,jaw reshaping,lower-face width,v4 anatomy layers,8.02512064246308e-05,-0.055218875474659646
+1812,jaw reshaping,lower-face width,Stage 2,-0.010534324643782789,-0.055218875474659646
+1812,jaw reshaping,lower-face width,v4 selected + mask,0.0,-0.055218875474659646
+1812,jaw reshaping,lower-face width,v4 anatomy + mask,-0.010789817122215606,-0.055218875474659646
+1812,jaw reshaping,lower-face width,Stage 2 + mask,-0.011029222908574443,-0.055218875474659646
+1819,jaw reshaping,lower-face width,v4 selected layers,0.0,0.025641438680068962
+1819,jaw reshaping,lower-face width,v4 anatomy layers,0.014470878342684568,0.025641438680068962
+1819,jaw reshaping,lower-face width,Stage 2,0.011302667757615792,0.025641438680068962
+1819,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.025641438680068962
+1819,jaw reshaping,lower-face width,v4 anatomy + mask,0.011079446309117724,0.025641438680068962
+1819,jaw reshaping,lower-face width,Stage 2 + mask,4.830826556156964e-05,0.025641438680068962
+1827,jaw reshaping,lower-face width,v4 selected layers,0.0,-0.012217246992720643
+1827,jaw reshaping,lower-face width,v4 anatomy layers,-0.0006338118765107925,-0.012217246992720643
+1827,jaw reshaping,lower-face width,Stage 2,0.010860038558354823,-0.012217246992720643
+1827,jaw reshaping,lower-face width,v4 selected + mask,0.0,-0.012217246992720643
+1827,jaw reshaping,lower-face width,v4 anatomy + mask,0.010912584865701014,-0.012217246992720643
+1827,jaw reshaping,lower-face width,Stage 2 + mask,0.022641911899987877,-0.012217246992720643
+1828,jaw reshaping,lower-face width,v4 selected layers,0.0,0.04167192212536519
+1828,jaw reshaping,lower-face width,v4 anatomy layers,0.011959150550896025,0.04167192212536519
+1828,jaw reshaping,lower-face width,Stage 2,-0.004787961696306464,0.04167192212536519
+1828,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.04167192212536519
+1828,jaw reshaping,lower-face width,v4 anatomy + mask,-0.004787961696306464,0.04167192212536519
+1828,jaw reshaping,lower-face width,Stage 2 + mask,0.0352941176470587,0.04167192212536519
+1833,jaw reshaping,lower-face width,v4 selected layers,0.0,0.0023527718775999684
+1833,jaw reshaping,lower-face width,v4 anatomy layers,0.009119021809998573,0.0023527718775999684
+1833,jaw reshaping,lower-face width,Stage 2,-0.015347297849529928,0.0023527718775999684
+1833,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.0023527718775999684
+1833,jaw reshaping,lower-face width,v4 anatomy + mask,0.011440668018591449,0.0023527718775999684
+1833,jaw reshaping,lower-face width,Stage 2 + mask,-0.0019567571569827358,0.0023527718775999684
+1843,jaw reshaping,lower-face width,v4 selected layers,0.0,-0.04148508553462893
+1843,jaw reshaping,lower-face width,v4 anatomy layers,0.010713680619877985,-0.04148508553462893
+1843,jaw reshaping,lower-face width,Stage 2,-0.011462728997062133,-0.04148508553462893
+1843,jaw reshaping,lower-face width,v4 selected + mask,0.0,-0.04148508553462893
+1843,jaw reshaping,lower-face width,v4 anatomy + mask,0.021997695724366828,-0.04148508553462893
+1843,jaw reshaping,lower-face width,Stage 2 + mask,0.010713680619877985,-0.04148508553462893
+1845,jaw reshaping,lower-face width,v4 selected layers,0.0,-0.017787564542033785
+1845,jaw reshaping,lower-face width,v4 anatomy layers,0.023255813953488413,-0.017787564542033785
+1845,jaw reshaping,lower-face width,Stage 2,0.023255813953488413,-0.017787564542033785
+1845,jaw reshaping,lower-face width,v4 selected + mask,0.0,-0.017787564542033785
+1845,jaw reshaping,lower-face width,v4 anatomy + mask,0.023255813953488413,-0.017787564542033785
+1845,jaw reshaping,lower-face width,Stage 2 + mask,0.0348837209302324,-0.017787564542033785
+1860,jaw reshaping,lower-face width,v4 selected layers,0.0,0.08635263243149405
+1860,jaw reshaping,lower-face width,v4 anatomy layers,0.023923122588548118,0.08635263243149405
+1860,jaw reshaping,lower-face width,Stage 2,0.04386474515767236,0.08635263243149405
+1860,jaw reshaping,lower-face width,v4 selected + mask,0.0,0.08635263243149405
+1860,jaw reshaping,lower-face width,v4 anatomy + mask,0.035914667576423476,0.08635263243149405
+1860,jaw reshaping,lower-face width,Stage 2 + mask,0.04818101004452702,0.08635263243149405
+1913,lip filler,lip height,v4 selected layers,0.00904274823472942,0.0652331612740788
+1913,lip filler,lip height,v4 anatomy layers,0.0223205038117196,0.0652331612740788
+1913,lip filler,lip height,Stage 2,0.0564092119982014,0.0652331612740788
+1913,lip filler,lip height,v4 selected + mask,0.00904274823472942,0.0652331612740788
+1913,lip filler,lip height,v4 anatomy + mask,0.00904274823472942,0.0652331612740788
+1913,lip filler,lip height,Stage 2 + mask,0.0318434030257716,0.0652331612740788
+1917,lip filler,lip height,v4 selected layers,0.0111111111111111,0.08887242950754023
+1917,lip filler,lip height,v4 anatomy layers,0.022222222222222227,0.08887242950754023
+1917,lip filler,lip height,Stage 2,0.02476849764703104,0.08887242950754023
+1917,lip filler,lip height,v4 selected + mask,0.0,0.08887242950754023
+1917,lip filler,lip height,v4 anatomy + mask,0.011099452382655806,0.08887242950754023
+1917,lip filler,lip height,Stage 2 + mask,0.024456647923317587,0.08887242950754023
+1921,lip filler,lip height,v4 selected layers,0.01134871368250387,0.03666563605429485
+1921,lip filler,lip height,v4 anatomy layers,0.03405020403528175,0.03666563605429485
+1921,lip filler,lip height,Stage 2,0.01999959053233344,0.03666563605429485
+1921,lip filler,lip height,v4 selected + mask,0.01134871368250387,0.03666563605429485
+1921,lip filler,lip height,v4 anatomy + mask,0.02544490090060103,0.03666563605429485
+1921,lip filler,lip height,Stage 2 + mask,0.02269884603622946,0.03666563605429485
+1973,face slimming,lower-face width,v4 selected layers,-0.045887423209265865,-0.02649256024393498
+1973,face slimming,lower-face width,v4 anatomy layers,-0.04583701078921876,-0.02649256024393498
+1973,face slimming,lower-face width,Stage 2,-0.034343196267880405,-0.02649256024393498
+1973,face slimming,lower-face width,v4 selected + mask,-0.06072786578928979,-0.02649256024393498
+1973,face slimming,lower-face width,v4 anatomy + mask,-0.04583701078921876,-0.02649256024393498
+1973,face slimming,lower-face width,Stage 2 + mask,-0.02298698730161819,-0.02649256024393498
+1975,face slimming,lower-face width,v4 selected layers,-0.033288300830008,0.05173853323069544
+1975,face slimming,lower-face width,v4 anatomy layers,-0.019890172739487344,0.05173853323069544
+1975,face slimming,lower-face width,Stage 2,-0.01123478581676407,0.05173853323069544
+1975,face slimming,lower-face width,v4 selected + mask,-0.036075577743408305,0.05173853323069544
+1975,face slimming,lower-face width,v4 anatomy + mask,-0.02246956319267035,0.05173853323069544
+1975,face slimming,lower-face width,Stage 2 + mask,-0.02246956319267035,0.05173853323069544
+1980,face slimming,lower-face width,v4 selected layers,-0.030565900124194023,0.018034470750944553
+1980,face slimming,lower-face width,v4 anatomy layers,-0.055784817308972556,0.018034470750944553
+1980,face slimming,lower-face width,Stage 2,-0.03356757310455172,0.018034470750944553
+1980,face slimming,lower-face width,v4 selected + mask,-0.032972608835700745,0.018034470750944553
+1980,face slimming,lower-face width,v4 anatomy + mask,-0.02245890314111887,0.018034470750944553
+1980,face slimming,lower-face width,Stage 2 + mask,-0.00835196983421782,0.018034470750944553
+1986,face slimming,lower-face width,v4 selected layers,0.003808166933665369,-0.022576906304938138
+1986,face slimming,lower-face width,v4 anatomy layers,-0.03368743489272519,-0.022576906304938138
+1986,face slimming,lower-face width,Stage 2,-0.022576906304938138,-0.022576906304938138
+1986,face slimming,lower-face width,v4 selected + mask,-0.011215003127660772,-0.022576906304938138
+1986,face slimming,lower-face width,v4 anatomy + mask,-0.011215003127660772,-0.022576906304938138
+1986,face slimming,lower-face width,Stage 2 + mask,0.05001988107285671,-0.022576906304938138
+1990,face slimming,lower-face width,v4 selected layers,-0.04452125489073833,-0.18616030521805937
+1990,face slimming,lower-face width,v4 anatomy layers,-0.030541351193184463,-0.18616030521805937
+1990,face slimming,lower-face width,Stage 2,-0.004830603185093318,-0.18616030521805937
+1990,face slimming,lower-face width,v4 selected + mask,-0.052960774693438406,-0.18616030521805937
+1990,face slimming,lower-face width,v4 anatomy + mask,-0.030491194845128744,-0.18616030521805937
+1990,face slimming,lower-face width,Stage 2 + mask,-0.019256392816875856,-0.18616030521805937
+2001,face slimming,lower-face width,v4 selected layers,-0.048084781443325175,-0.03409090909090917
+2001,face slimming,lower-face width,v4 anatomy layers,-0.04524605591197539,-0.03409090909090917
+2001,face slimming,lower-face width,Stage 2,-0.048162794895458605,-0.03409090909090917
+2001,face slimming,lower-face width,v4 selected + mask,-0.05932026797355605,-0.03409090909090917
+2001,face slimming,lower-face width,v4 anatomy + mask,-0.05932026797355605,-0.03409090909090917
+2001,face slimming,lower-face width,Stage 2 + mask,-0.05932026797355605,-0.03409090909090917
+2046,face slimming,lower-face width,v4 selected layers,-0.030132788559754875,-3.8289355842824335e-05
+2046,face slimming,lower-face width,v4 anatomy layers,-0.05617977528089879,-3.8289355842824335e-05
+2046,face slimming,lower-face width,Stage 2,-0.04144701874270318,-3.8289355842824335e-05
+2046,face slimming,lower-face width,v4 selected + mask,-0.059425717852684024,-3.8289355842824335e-05
+2046,face slimming,lower-face width,v4 anatomy + mask,-0.04494382022471899,-3.8289355842824335e-05
+2046,face slimming,lower-face width,Stage 2 + mask,-0.07048852069823375,-3.8289355842824335e-05
+2063,lip filler,lip height,v4 selected layers,0.0019838794659720604,0.03721289082577259
+2063,lip filler,lip height,v4 anatomy layers,0.02320494301176923,0.03721289082577259
+2063,lip filler,lip height,Stage 2,0.03185375248215386,0.03721289082577259
+2063,lip filler,lip height,v4 selected + mask,0.008880431190109978,0.03721289082577259
+2063,lip filler,lip height,v4 anatomy + mask,0.01128620504736741,0.03721289082577259
+2063,lip filler,lip height,Stage 2 + mask,0.0348325352159812,0.03721289082577259
+2068,lip filler,lip height,v4 selected layers,0.01176389180036172,0.037629127338392354
+2068,lip filler,lip height,v4 anatomy layers,0.02385591098137002,0.037629127338392354
+2068,lip filler,lip height,Stage 2,0.023488723882776674,0.037629127338392354
+2068,lip filler,lip height,v4 selected + mask,0.01176389180036172,0.037629127338392354
+2068,lip filler,lip height,v4 anatomy + mask,0.023488723882776674,0.037629127338392354
+2068,lip filler,lip height,Stage 2 + mask,0.01176389180036172,0.037629127338392354
+2071,lip filler,lip height,v4 selected layers,0.011235245872283056,0.06770638244534916
+2071,lip filler,lip height,v4 anatomy layers,0.011235245872283056,0.06770638244534916
+2071,lip filler,lip height,Stage 2,0.02247049174456614,0.06770638244534916
+2071,lip filler,lip height,v4 selected + mask,0.0,0.06770638244534916
+2071,lip filler,lip height,v4 anatomy + mask,0.011235245872283056,0.06770638244534916
+2071,lip filler,lip height,Stage 2 + mask,0.011235245872283056,0.06770638244534916
+2076,lip filler,lip height,v4 selected layers,0.009239947831546469,0.047080578078220886
+2076,lip filler,lip height,v4 anatomy layers,0.022263441192118483,0.047080578078220886
+2076,lip filler,lip height,Stage 2,0.034005445491810615,0.047080578078220886
+2076,lip filler,lip height,v4 selected + mask,0.00966221592847133,0.047080578078220886
+2076,lip filler,lip height,v4 anatomy + mask,0.022253170304791153,0.047080578078220886
+2076,lip filler,lip height,Stage 2 + mask,0.02409207233109445,0.047080578078220886
+2079,lip filler,lip height,v4 selected layers,0.01154490981897674,0.03398001005782303
+2079,lip filler,lip height,v4 anatomy layers,0.022466238252069226,0.03398001005782303
+2079,lip filler,lip height,Stage 2,0.011233119126034613,0.03398001005782303
+2079,lip filler,lip height,v4 selected + mask,0.011233119126034613,0.03398001005782303
+2079,lip filler,lip height,v4 anatomy + mask,0.024890325713706113,0.03398001005782303
+2079,lip filler,lip height,Stage 2 + mask,0.0,0.03398001005782303
+2081,lip filler,lip height,v4 selected layers,-0.00029547854427469655,0.05588429673662418
+2081,lip filler,lip height,v4 anatomy layers,0.022176431568084853,0.05588429673662418
+2081,lip filler,lip height,Stage 2,0.03339678457853723,0.05588429673662418
+2081,lip filler,lip height,v4 selected + mask,0.0021304662974004906,0.05588429673662418
+2081,lip filler,lip height,v4 anatomy + mask,0.013494102661036844,0.05588429673662418
+2081,lip filler,lip height,Stage 2 + mask,0.02512814858863502,0.05588429673662418
+2092,lip filler,lip height,v4 selected layers,0.00894840109127798,-0.0060911721447418354
+2092,lip filler,lip height,v4 anatomy layers,0.020180813763588157,-0.0060911721447418354
+2092,lip filler,lip height,Stage 2,0.043186781634059535,-0.0060911721447418354
+2092,lip filler,lip height,v4 selected + mask,0.011627120962143855,-0.0060911721447418354
+2092,lip filler,lip height,v4 anatomy + mask,0.020180813763588157,-0.0060911721447418354
+2092,lip filler,lip height,Stage 2 + mask,0.03193188851829665,-0.0060911721447418354
+2099,lip filler,lip height,v4 selected layers,-0.0019031584456444817,0.02034854207618747
+2099,lip filler,lip height,v4 anatomy layers,0.009205210196928965,0.02034854207618747
+2099,lip filler,lip height,Stage 2,0.0317302755535282,0.02034854207618747
+2099,lip filler,lip height,v4 selected + mask,0.009238116772632532,0.02034854207618747
+2099,lip filler,lip height,v4 anatomy + mask,0.009238116772632532,0.02034854207618747
+2099,lip filler,lip height,Stage 2 + mask,0.03366745618437683,0.02034854207618747
+2104,lip filler,lip height,v4 selected layers,0.011235955056179775,0.028169681997281287
+2104,lip filler,lip height,v4 anatomy layers,0.03396309601736225,0.028169681997281287
+2104,lip filler,lip height,Stage 2,0.06429463171036207,0.028169681997281287
+2104,lip filler,lip height,v4 selected + mask,0.011516678589896495,0.028169681997281287
+2104,lip filler,lip height,v4 anatomy + mask,0.011516678589896495,0.028169681997281287
+2104,lip filler,lip height,Stage 2 + mask,0.06427748652145718,0.028169681997281287
+2126,lip filler,lip height,v4 selected layers,0.011342072528765818,0.08748471265592062
+2126,lip filler,lip height,v4 anatomy layers,0.011354565879381412,0.08748471265592062
+2126,lip filler,lip height,Stage 2,0.03373396356884492,0.08748471265592062
+2126,lip filler,lip height,v4 selected + mask,0.02268645385560883,0.08748471265592062
+2126,lip filler,lip height,v4 anatomy + mask,0.011342072528765818,0.08748471265592062
+2126,lip filler,lip height,Stage 2 + mask,0.024735363445264752,0.08748471265592062
+2139,lip filler,lip height,v4 selected layers,0.011565408918759096,0.03162632422526626
+2139,lip filler,lip height,v4 anatomy layers,0.02278234146827962,0.03162632422526626
+2139,lip filler,lip height,Stage 2,0.022483257054706746,0.03162632422526626
+2139,lip filler,lip height,v4 selected + mask,0.011235245872283084,0.03162632422526626
+2139,lip filler,lip height,v4 anatomy + mask,0.022470491744566168,0.03162632422526626
+2139,lip filler,lip height,Stage 2 + mask,0.011235245872283084,0.03162632422526626
+2140,lip filler,lip height,v4 selected layers,0.011565408918759096,0.03162632422526626
+2140,lip filler,lip height,v4 anatomy layers,0.02278234146827962,0.03162632422526626
+2140,lip filler,lip height,Stage 2,0.022483257054706746,0.03162632422526626
+2140,lip filler,lip height,v4 selected + mask,0.011235245872283084,0.03162632422526626
+2140,lip filler,lip height,v4 anatomy + mask,0.022470491744566168,0.03162632422526626
+2140,lip filler,lip height,Stage 2 + mask,0.011235245872283084,0.03162632422526626
+2145,lip filler,lip height,v4 selected layers,-0.0028989764192005607,0.02539852455980962
+2145,lip filler,lip height,v4 anatomy layers,0.022960910300552972,0.02539852455980962
+2145,lip filler,lip height,Stage 2,0.01982682903845398,0.02539852455980962
+2145,lip filler,lip height,v4 selected + mask,-0.0002871579795641066,0.02539852455980962
+2145,lip filler,lip height,v4 anatomy + mask,0.011206335671244988,0.02539852455980962
+2145,lip filler,lip height,Stage 2 + mask,0.01982682903845398,0.02539852455980962
+2150,lip filler,lip height,v4 selected layers,0.0138441302464819,0.04545161091530908
+2150,lip filler,lip height,v4 anatomy layers,0.02272580545765454,0.04545161091530908
+2150,lip filler,lip height,Stage 2,0.025337623897290995,0.04545161091530908
+2150,lip filler,lip height,v4 selected + mask,0.0138441302464819,0.04545161091530908
+2150,lip filler,lip height,v4 anatomy + mask,0.0138441302464819,0.04545161091530908
+2150,lip filler,lip height,Stage 2 + mask,0.025337623897290995,0.04545161091530908
+2154,lip filler,lip height,v4 selected layers,0.0,0.02017801088352103
+2154,lip filler,lip height,v4 anatomy layers,0.021370036606117776,0.02017801088352103
+2154,lip filler,lip height,Stage 2,0.021370036606117776,0.02017801088352103
+2154,lip filler,lip height,v4 selected + mask,0.0,0.02017801088352103
+2154,lip filler,lip height,v4 anatomy + mask,0.0003540269073684099,0.02017801088352103
+2154,lip filler,lip height,Stage 2 + mask,0.021370036606117776,0.02017801088352103
+2155,lip filler,lip height,v4 selected layers,0.0,0.06255864968048325
+2155,lip filler,lip height,v4 anatomy layers,0.02298698730161819,0.06255864968048325
+2155,lip filler,lip height,Stage 2,0.04629299234973264,0.06255864968048325
+2155,lip filler,lip height,v4 selected + mask,0.011876185364233044,0.06255864968048325
+2155,lip filler,lip height,v4 anatomy + mask,0.011504881992121019,0.06255864968048325
+2155,lip filler,lip height,Stage 2 + mask,0.034480480952427284,0.06255864968048325
+2156,lip filler,lip height,v4 selected layers,0.011221062194349096,0.011221062194349096
+2156,lip filler,lip height,v4 anatomy layers,0.030836454431960036,0.011221062194349096
+2156,lip filler,lip height,Stage 2,0.04492679981119829,0.011221062194349096
+2156,lip filler,lip height,v4 selected + mask,0.011235955056179775,0.011221062194349096
+2156,lip filler,lip height,v4 anatomy + mask,0.022711522805955953,0.011221062194349096
+2156,lip filler,lip height,Stage 2 + mask,0.03364263877520052,0.011221062194349096
+2167,face lift,lower-face width,v4 selected layers,-0.013323524274164056,0.08657327512620716
+2167,face lift,lower-face width,v4 anatomy layers,-0.013323524274164056,0.08657327512620716
+2167,face lift,lower-face width,Stage 2,-0.03604968300136213,0.08657327512620716
+2167,face lift,lower-face width,v4 selected + mask,-0.024686609152209327,0.08657327512620716
+2167,face lift,lower-face width,v4 anatomy + mask,-0.013323524274164056,0.08657327512620716
+2167,face lift,lower-face width,Stage 2 + mask,-0.02474286339916043,0.08657327512620716
+2171,face lift,lower-face width,v4 selected layers,-0.025906473301881672,0.01112688811496132
+2171,face lift,lower-face width,v4 anatomy layers,-0.014606140070284157,0.01112688811496132
+2171,face lift,lower-face width,Stage 2,-0.025779027794825993,0.01112688811496132
+2171,face lift,lower-face width,v4 selected + mask,-0.0147960479983269,0.01112688811496132
+2171,face lift,lower-face width,v4 anatomy + mask,-0.011427287329415226,0.01112688811496132
+2171,face lift,lower-face width,Stage 2 + mask,-0.02266253320169831,0.01112688811496132
+2177,face lift,lower-face width,v4 selected layers,0.011810946614698059,-0.02342846559779188
+2177,face lift,lower-face width,v4 anatomy layers,0.058819459001808516,-0.02342846559779188
+2177,face lift,lower-face width,Stage 2,0.07610142525109498,-0.02342846559779188
+2177,face lift,lower-face width,v4 selected + mask,0.047101519202630726,-0.02342846559779188
+2177,face lift,lower-face width,v4 anatomy + mask,0.023714500281799777,-0.02342846559779188
+2177,face lift,lower-face width,Stage 2 + mask,0.07068918146103154,-0.02342846559779188
+2184,face lift,lower-face width,v4 selected layers,0.0034447266260582143,-0.008303320924347046
+2184,face lift,lower-face width,v4 anatomy layers,-0.0002009792637049923,-0.008303320924347046
+2184,face lift,lower-face width,Stage 2,-0.011611508625188893,-0.008303320924347046
+2184,face lift,lower-face width,v4 selected + mask,-0.011312625382512875,-0.008303320924347046
+2184,face lift,lower-face width,v4 anatomy + mask,-0.011312625382512875,-0.008303320924347046
+2184,face lift,lower-face width,Stage 2 + mask,-0.008099622195690381,-0.008303320924347046
+2189,face lift,lower-face width,v4 selected layers,0.010744343315406635,0.02998236007727062
+2189,face lift,lower-face width,v4 anatomy layers,0.010744343315406635,0.02998236007727062
+2189,face lift,lower-face width,Stage 2,0.028361914811617206,0.02998236007727062
+2189,face lift,lower-face width,v4 selected + mask,0.010665427752513557,0.02998236007727062
+2189,face lift,lower-face width,v4 anatomy + mask,0.010327444060672653,0.02998236007727062
+2189,face lift,lower-face width,Stage 2 + mask,0.010665427752513557,0.02998236007727062
+2191,face lift,lower-face width,v4 selected layers,-0.0076182838813152465,-0.11472770164971946
+2191,face lift,lower-face width,v4 anatomy layers,0.00019646860385424958,-0.11472770164971946
+2191,face lift,lower-face width,Stage 2,0.011453364958478707,-0.11472770164971946
+2191,face lift,lower-face width,v4 selected + mask,4.911984172450978e-05,-0.11472770164971946
+2191,face lift,lower-face width,v4 anatomy + mask,-0.011444709600593628,-0.11472770164971946
+2191,face lift,lower-face width,Stage 2 + mask,0.00019646860385424958,-0.11472770164971946
+2193,face lift,lower-face width,v4 selected layers,-5.484739749217482e-05,-0.034963086826786505
+2193,face lift,lower-face width,v4 anatomy layers,-0.011627384644153693,-0.034963086826786505
+2193,face lift,lower-face width,Stage 2,0.002651669367781384,-0.034963086826786505
+2193,face lift,lower-face width,v4 selected + mask,0.02621054247938881,-0.034963086826786505
+2193,face lift,lower-face width,v4 anatomy + mask,0.04970518097803556,-0.034963086826786505
+2193,face lift,lower-face width,Stage 2 + mask,-0.00642251074189959,-0.034963086826786505
+2202,face lift,lower-face width,v4 selected layers,0.0,0.018722864221429436
+2202,face lift,lower-face width,v4 anatomy layers,0.011771641889476214,0.018722864221429436
+2202,face lift,lower-face width,Stage 2,0.0,0.018722864221429436
+2202,face lift,lower-face width,v4 selected + mask,0.0,0.018722864221429436
+2202,face lift,lower-face width,v4 anatomy + mask,0.011627506587406078,0.018722864221429436
+2202,face lift,lower-face width,Stage 2 + mask,0.01656348471846325,0.018722864221429436
+2204,face lift,lower-face width,v4 selected layers,-0.0114458034622551,-0.011363636363636465
+2204,face lift,lower-face width,v4 anatomy layers,-0.022727272727272707,-0.011363636363636465
+2204,face lift,lower-face width,Stage 2,-0.011395077228876005,-0.011363636363636465
+2204,face lift,lower-face width,v4 selected + mask,-0.022522539137811437,-0.011363636363636465
+2204,face lift,lower-face width,v4 anatomy + mask,-0.02280870619108244,-0.011363636363636465
+2204,face lift,lower-face width,Stage 2 + mask,-0.011363636363636465,-0.011363636363636465
+2221,face lift,lower-face width,v4 selected layers,0.0,8.199957229049204e-05
+2221,face lift,lower-face width,v4 anatomy layers,-0.011411756005196505,8.199957229049204e-05
+2221,face lift,lower-face width,Stage 2,-0.011411756005196505,8.199957229049204e-05
+2221,face lift,lower-face width,v4 selected + mask,0.0,8.199957229049204e-05
+2221,face lift,lower-face width,v4 anatomy + mask,0.00015961475201708986,8.199957229049204e-05
+2221,face lift,lower-face width,Stage 2 + mask,-0.011411756005196505,8.199957229049204e-05
+2238,face lift,lower-face width,v4 selected layers,-0.00405384781072371,0.03819893358749549
+2238,face lift,lower-face width,v4 anatomy layers,0.011815414879392305,0.03819893358749549
+2238,face lift,lower-face width,Stage 2,-0.00405384781072371,0.03819893358749549
+2238,face lift,lower-face width,v4 selected + mask,-0.004145028892293512,0.03819893358749549
+2238,face lift,lower-face width,v4 anatomy + mask,0.007523939808481428,0.03819893358749549
+2238,face lift,lower-face width,Stage 2 + mask,0.007523939808481428,0.03819893358749549
+2242,face lift,lower-face width,v4 selected layers,3.737321918473313e-05,-0.015100477440541438
+2242,face lift,lower-face width,v4 anatomy layers,-0.015014681909998107,-0.015100477440541438
+2242,face lift,lower-face width,Stage 2,-0.015065540440264424,-0.015100477440541438
+2242,face lift,lower-face width,v4 selected + mask,-0.015151332611480939,-0.015100477440541438
+2242,face lift,lower-face width,v4 anatomy + mask,-0.04106811672015476,-0.015100477440541438
+2242,face lift,lower-face width,Stage 2 + mask,-0.015065540440264424,-0.015100477440541438
+2244,face lift,lower-face width,v4 selected layers,-4.9540000518488725e-05,-0.011255838097658177
+2244,face lift,lower-face width,v4 anatomy layers,0.01158190255424807,-0.011255838097658177
+2244,face lift,lower-face width,Stage 2,-0.01134316191725837,-0.011255838097658177
+2244,face lift,lower-face width,v4 selected + mask,0.027078349076457675,-0.011255838097658177
+2244,face lift,lower-face width,v4 anatomy + mask,3.852983896024398e-05,-0.011255838097658177
+2244,face lift,lower-face width,Stage 2 + mask,0.01590220482464777,-0.011255838097658177
+2245,face lift,lower-face width,v4 selected layers,-0.011540916525441869,-0.057561611875557306
+2245,face lift,lower-face width,v4 anatomy layers,-0.022941398944601232,-0.057561611875557306
+2245,face lift,lower-face width,Stage 2,-0.06555108894176986,-0.057561611875557306
+2245,face lift,lower-face width,v4 selected + mask,-0.011447529040463866,-0.057561611875557306
+2245,face lift,lower-face width,v4 anatomy + mask,-0.011587637272320928,-0.057561611875557306
+2245,face lift,lower-face width,Stage 2 + mask,9.122325352595162e-05,-0.057561611875557306
+2248,face lift,lower-face width,v4 selected layers,0.025308346645483315,-0.07779761130509422
+2248,face lift,lower-face width,v4 anatomy layers,-0.01930755370519499,-0.07779761130509422
+2248,face lift,lower-face width,Stage 2,-0.0033984975641483395,-0.07779761130509422
+2248,face lift,lower-face width,v4 selected + mask,-0.023389693960436553,-0.07779761130509422
+2248,face lift,lower-face width,v4 anatomy + mask,0.013033699911717989,-0.07779761130509422
+2248,face lift,lower-face width,Stage 2 + mask,0.000559600438477581,-0.07779761130509422
+2249,face lift,lower-face width,v4 selected layers,0.0,0.047982786160871704
+2249,face lift,lower-face width,v4 anatomy layers,0.0,0.047982786160871704
+2249,face lift,lower-face width,Stage 2,0.022469528482682577,0.047982786160871704
+2249,face lift,lower-face width,v4 selected + mask,0.011234759782082104,0.047982786160871704
+2249,face lift,lower-face width,v4 anatomy + mask,0.0,0.047982786160871704
+2249,face lift,lower-face width,Stage 2 + mask,0.011182745869710464,0.047982786160871704
+2253,face lift,lower-face width,v4 selected layers,-0.0038677131843636303,-0.025264543722162802
+2253,face lift,lower-face width,v4 anatomy layers,-0.026594615858003934,-0.025264543722162802
+2253,face lift,lower-face width,Stage 2,-0.015105206685079642,-0.025264543722162802
+2253,face lift,lower-face width,v4 selected + mask,0.015200353508920461,-0.025264543722162802
+2253,face lift,lower-face width,v4 anatomy + mask,-0.026851100613320522,-0.025264543722162802
+2253,face lift,lower-face width,Stage 2 + mask,0.02324619346264023,-0.025264543722162802
+2255,face lift,lower-face width,v4 selected layers,0.003213906996057725,0.04944875684848715
+2255,face lift,lower-face width,v4 anatomy layers,0.01448505939670608,0.04944875684848715
+2255,face lift,lower-face width,Stage 2,0.026196717270312364,0.04944875684848715
+2255,face lift,lower-face width,v4 selected + mask,0.000263557569260664,0.04944875684848715
+2255,face lift,lower-face width,v4 anatomy + mask,0.003213906996057725,0.04944875684848715
+2255,face lift,lower-face width,Stage 2 + mask,0.037822720061847726,0.04944875684848715

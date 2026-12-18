@@ -1,0 +1,99 @@
+{
+  "folds": 5,
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "epochs": 200,
+  "patience": 15,
+  "flip": false,
+  "ema": false,
+  "dino_tokens": "cls",
+  "out": "v3_legacy",
+  "legacy": true,
+  "epochs_from": null,
+  "prepare_only": false,
+  "new_split": false,
+  "evaluate_test": false,
+  "force": false,
+  "stretch": true,
+  "lr": 0.0003,
+  "weight_decay": 0.001,
+  "ema_decay": 0.99,
+  "inner_stop_frac": 0.15,
+  "region_boxes": {
+    "full_face": [
+      0.13,
+      0.12,
+      0.87,
+      0.91
+    ],
+    "forehead": [
+      0.16,
+      0.1,
+      0.84,
+      0.49
+    ],
+    "eyes": [
+      0.13,
+      0.27,
+      0.87,
+      0.61
+    ],
+    "nose": [
+      0.25,
+      0.36,
+      0.75,
+      0.77
+    ],
+    "midface": [
+      0.13,
+      0.37,
+      0.87,
+      0.82
+    ],
+    "mouth": [
+      0.18,
+      0.57,
+      0.82,
+      0.89
+    ],
+    "lower_face": [
+      0.1,
+      0.48,
+      0.9,
+      0.97
+    ]
+  },
+  "region_sizes": {
+    "full_face": [
+      224,
+      210
+    ],
+    "forehead": [
+      126,
+      224
+    ],
+    "eyes": [
+      98,
+      224
+    ],
+    "nose": [
+      182,
+      224
+    ],
+    "midface": [
+      140,
+      224
+    ],
+    "mouth": [
+      112,
+      224
+    ],
+    "lower_face": [
+      140,
+      224
+    ]
+  }
+}

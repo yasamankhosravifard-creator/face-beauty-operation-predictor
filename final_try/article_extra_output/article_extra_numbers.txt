@@ -1,0 +1,23 @@
+===== validation: 328 faces =====
+1. Fallback box used (no dlib face): 0 of 328 faces
+2. Means over faces (statistical selection vs article rule):
+   v4 selected layers     % inside  14.76 | toward real after +0.260 | identity 0.995 | inside 1.72 | outside 1.102
+   v4 anatomy layers      % inside  15.45 | toward real after +0.383 | identity 0.991 | inside 2.75 | outside 1.669
+   v4 selected + mask     % inside  94.06 | toward real after +0.251 | identity 0.997 | inside 1.60 | outside 0.011
+   v4 anatomy + mask      % inside  93.32 | toward real after +0.376 | identity 0.994 | inside 2.52 | outside 0.019
+   v4 selected + mask − v4 anatomy + mask, moved_toward_real_after_inside: -0.125 [-0.170, -0.080] (328 faces)
+   v4 selected + mask − v4 anatomy + mask, identity_cosine_to_recon: +0.003 [+0.002, +0.003] (328 faces)
+   v4 selected layers − v4 anatomy layers, moved_toward_real_after_inside: -0.123 [-0.176, -0.073] (328 faces)
+   v4 selected layers − v4 anatomy layers, identity_cosine_to_recon: +0.004 [+0.003, +0.004] (328 faces)
+
+===== test: 326 faces =====
+1. Fallback box used (no dlib face): 0 of 326 faces
+2. Means over faces (statistical selection vs article rule):
+   v4 selected layers     % inside  15.56 | toward real after +0.136 | identity 0.995 | inside 1.75 | outside 1.112
+   v4 anatomy layers      % inside  15.61 | toward real after +0.221 | identity 0.991 | inside 2.81 | outside 1.684
+   v4 selected + mask     % inside  93.94 | toward real after +0.136 | identity 0.997 | inside 1.63 | outside 0.012
+   v4 anatomy + mask      % inside  93.14 | toward real after +0.226 | identity 0.994 | inside 2.58 | outside 0.021
+   v4 selected + mask − v4 anatomy + mask, moved_toward_real_after_inside: -0.090 [-0.145, -0.037] (326 faces)
+   v4 selected + mask − v4 anatomy + mask, identity_cosine_to_recon: +0.003 [+0.002, +0.003] (326 faces)
+   v4 selected layers − v4 anatomy layers, moved_toward_real_after_inside: -0.086 [-0.145, -0.025] (326 faces)
+   v4 selected layers − v4 anatomy layers, identity_cosine_to_recon: +0.004 [+0.004, +0.004] (326 faces)

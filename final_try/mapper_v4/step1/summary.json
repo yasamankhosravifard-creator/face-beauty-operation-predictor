@@ -1,0 +1,80 @@
+{
+  "validation_latent_mse": {
+    "identity, all validation pairs (should match 0.578901)": 0.5789012432413374,
+    "identity (output = before)": 0.577362121454415,
+    "shared shift only (b)": 0.5781340883938758,
+    "full linear model (b + operations)": 0.5737804222221919,
+    "full linear model, shuffled labels": 0.5837705428744603,
+    "operations only (no b)": 0.576495296995164,
+    "operations only, selected layers": 0.5764960957542838
+  },
+  "whole_direction_split_half_cosine": {
+    "rejuvenation": 0.241,
+    "forehead botox": 0.3786,
+    "smile line botox": 0.2413,
+    "jaw reshaping": 0.0982,
+    "cheek filler": 0.0923,
+    "blepharoplasty": 0.3169,
+    "rhinoplasty": 0.4333,
+    "face lift": 0.2866,
+    "chin filler": 0.1374,
+    "face slimming": 0.3683,
+    "lip filler": 0.3875,
+    "under eye filler": 0.2632
+  },
+  "selected_layers": {
+    "rejuvenation": [
+      6,
+      7
+    ],
+    "forehead botox": [
+      6,
+      7
+    ],
+    "smile line botox": [
+      5,
+      6,
+      7
+    ],
+    "jaw reshaping": [],
+    "cheek filler": [],
+    "blepharoplasty": [
+      6,
+      7
+    ],
+    "rhinoplasty": [
+      1,
+      4,
+      6,
+      7
+    ],
+    "face lift": [
+      5,
+      6,
+      7
+    ],
+    "chin filler": [
+      4
+    ],
+    "face slimming": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "lip filler": [
+      1,
+      2,
+      7
+    ],
+    "under eye filler": [
+      6,
+      7
+    ]
+  },
+  "excluded_duplicate_val_pairs": 7,
+  "test_cache_opened": false
+}

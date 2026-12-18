@@ -1,0 +1,154 @@
+{
+  "lip filler": [
+    {
+      "row": 2125,
+      "file": "2126b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.887
+    },
+    {
+      "row": 343,
+      "file": "344b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.867
+    },
+    {
+      "row": 37,
+      "file": "38b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.831
+    },
+    {
+      "row": 2122,
+      "file": "2123b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.81
+    },
+    {
+      "row": 133,
+      "file": "134b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.81
+    },
+    {
+      "row": 335,
+      "file": "336b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.787
+    }
+  ],
+  "rhinoplasty": [
+    {
+      "row": 1745,
+      "file": "1746b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.989
+    },
+    {
+      "row": 1676,
+      "file": "1677b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.982
+    },
+    {
+      "row": 194,
+      "file": "195b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.981
+    },
+    {
+      "row": 1731,
+      "file": "1732b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.981
+    },
+    {
+      "row": 1694,
+      "file": "1695b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.979
+    },
+    {
+      "row": 1748,
+      "file": "1749b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.979
+    }
+  ],
+  "face slimming": [
+    {
+      "row": 2011,
+      "file": "2012b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.966
+    },
+    {
+      "row": 2022,
+      "file": "2023b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.927
+    },
+    {
+      "row": 1016,
+      "file": "1017b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.859
+    },
+    {
+      "row": 1988,
+      "file": "1989b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.831
+    },
+    {
+      "row": 1987,
+      "file": "1988b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.83
+    },
+    {
+      "row": 1981,
+      "file": "1982b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.81
+    }
+  ],
+  "forehead botox": [
+    {
+      "row": 1168,
+      "file": "1169b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.955
+    },
+    {
+      "row": 1224,
+      "file": "1225b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.955
+    },
+    {
+      "row": 63,
+      "file": "64b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.933
+    },
+    {
+      "row": 0,
+      "file": "1b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.927
+    },
+    {
+      "row": 516,
+      "file": "517b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.925
+    },
+    {
+      "row": 43,
+      "file": "44b.jpg",
+      "n_true_ops": 1,
+      "prob": 0.902
+    }
+  ]
+}

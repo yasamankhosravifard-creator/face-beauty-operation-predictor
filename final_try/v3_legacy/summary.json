@@ -1,0 +1,13 @@
+{
+  "final_model": "blend",
+  "oof_mAP_final": 0.502732853487238,
+  "oof_mAP_network_ensemble": 0.494637203154141,
+  "oof_mAP_network_plus_logreg_blend": 0.502732853487238,
+  "oof_mAP_single_seed_mean": 0.44468843325388163,
+  "oof_mAP_logistic_regression": 0.47167003437175903,
+  "fold_mAP_mean": 0.5234808601590073,
+  "fold_mAP_std": 0.018088255636792092,
+  "mAP_on_original_val_rows_final": 0.5717092133291727,
+  "oof_macro_F1_at_oof_thresholds (optimistic)": 0.512091663058926,
+  "chance_mAP": 0.09775808133472365
+}

@@ -1,0 +1,8 @@
+,val_latent_mse
+"identity, all validation pairs (should match 0.578901)",0.5789012432413374
+identity (output = before),0.577362121454415
+shared shift only (b),0.5781340883938758
+full linear model (b + operations),0.5737804222221919
+"full linear model, shuffled labels",0.5837705428744603
+operations only (no b),0.576495296995164
+"operations only, selected layers",0.5764960957542838
